@@ -4,10 +4,12 @@ One reference document per non-small source (a documentation site, a source repo
 
 ## Index
 
-No reference documents yet. Add one row per document when you create it.
+Add one row per document when you create it.
 
-| Reference document | Source |
-|--------------------|--------|
+| Reference document                               | Source                                                                  |
+|--------------------------------------------------|-------------------------------------------------------------------------|
+| [git-hooks-manual.md](git-hooks-manual.md)       | Git manual page "Hooks used by Git" (`githooks`)                         |
+| [testkit-forge-docs.md](testkit-forge-docs.md)   | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)       |
 
 ## Reference document format
 

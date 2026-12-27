@@ -4,10 +4,12 @@ General guidance for any project, grouped by language or tool. Nothing here depe
 
 | Folder                                                 | Covers                                                                                      |
 |--------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| [java](java/README.md)                                 | K.I.S.S., focused classes and methods, Lombok, language level, dependency seams, named constants (no magic numbers), comments, compatibility |
-| [testing](testing/README.md)                           | Test levels, the test-driven workflow, focus, Arrange-Act-Assert, fixtures and test data    |
+| [java](java/README.md)                                 | K.I.S.S., focused classes and methods, Lombok, one top-level type per file, language level, dependency seams, named constants (no magic numbers), comments, compatibility; [static analysis and formatting](java/static-analysis.md) |
+| [testing](testing/README.md)                           | Test levels, the test-driven workflow, focus, Arrange-Act-Assert, fixtures and test data; [test playbooks](testing/playbooks.md) for manual procedures |
 | [junit5](junit5/README.md)                             | JUnit 5 naming, organization, `@Nested`, `@DisplayName`, `@Tag`, parameterized tests        |
 | [conventional-commits](conventional-commits/README.md) | Commit message format, types, scopes, and breaking-change markers                           |
-| [agent-workflow](agent-workflow/README.md)             | Which pages apply to which files, creating and maintaining `AGENTS.md`, work logs, and local-only notes |
+| [git-hooks](git-hooks/README.md)                       | Storing and enabling Git hooks, staged-only checks, and what Git does with a hook           |
+| [markdown](markdown/README.md)                         | Writing rules for documentation (facts with sources, small files, reference documents) and Markdown linting |
+| [agent-workflow](agent-workflow/README.md)             | Which pages apply to which files, creating and maintaining `AGENTS.md`, work logs, and local-only notes; [context budget](agent-workflow/context-budget.md) for file size limits and sub-agents |
 
 Loader-specific guidance lives under [minecraft](../minecraft/README.md).

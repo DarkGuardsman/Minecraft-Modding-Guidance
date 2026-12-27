@@ -27,7 +27,23 @@ For the Forge version of this pattern, see [Custom recipes](../../minecraft/forg
 
 ## Lombok
 
-When Lombok is declared as a dependency in the build, use it by default for boilerplate instead of writing it by hand, unless the project's docs say otherwise. Typical uses are getters and setters, constructors, and private empty constructors on utility classes (`@NoArgsConstructor(access = AccessLevel.PRIVATE)`). Do not add Lombok to a project that does not already declare it unless asked.
+When Lombok is declared as a dependency in the build, use it by default for boilerplate instead of writing it by hand, unless the project's docs say otherwise. Typical uses are getters and setters and constructors. Do not add Lombok to a project that does not already declare it unless asked.
+
+- Prefer Lombok constructor annotations over manually written empty no-argument constructors.
+- For a static utility class, use `@NoArgsConstructor(access = AccessLevel.PRIVATE)`. Do not add an explicit empty private constructor.
+
+Source: a convention recorded in two projects' local notes (read 2026-12-27), not a Lombok requirement. See the [Lombok constructor documentation](https://projectlombok.org/features/constructor) for the annotation.
+
+## One top-level type per file
+
+Do not declare named enums, classes, interfaces, or records inside another type. Put each type in its own top-level source file, and keep package visibility unless broader visibility is required.
+
+Source: a convention recorded in a project's local notes (read 2026-12-27).
+
+When extracting an existing nested type:
+
+- Update every reference, including tests.
+- Account for source and binary compatibility when the nested type is public, because moving it changes its name for other code. See [Public API and persisted data](#public-api-and-persisted-data).
 
 ## Language level
 
@@ -64,6 +80,10 @@ if (index <= OUTPUT_INDEX) {
 ```
 
 For a Minecraft-specific application of this rule, see [Containers](../../minecraft/forge/1.14/containers.md).
+
+## Formatting and static analysis
+
+Follow the project's configured formatter and analysis tools. See [Static analysis and formatting](static-analysis.md).
 
 ## Comments
 

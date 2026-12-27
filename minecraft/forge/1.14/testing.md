@@ -4,7 +4,7 @@ Forge-specific notes that build on the general [Testing](../../../development/te
 
 ## Prefer a lightweight in-process Minecraft
 
-When a test needs Minecraft registries, recipes, or menus, prefer a lightweight in-process test library (for example MinecraftJUnit, published as `testkit-forge`) over starting the game. It provides a fake world and player and helpers for crafting, furnaces, and recipe loading.
+When a test needs Minecraft registries, recipes, or menus, prefer a lightweight in-process test library (for example MinecraftJUnit, published as `testkit-forge`) over starting the game. It provides a fake world and player and helpers for crafting, furnaces, and recipe loading. Its feature documentation is the source for how to use each helper; see the [testkit Forge documentation](../../../references/testkit-forge-docs.md) reference for what was read and at which commit. Do not repeat that documentation in this repository.
 
 - Create and tear down the test manager in a shared helper with a narrow purpose, so each test class only states what it expects.
 - Fake worlds do not load data-pack recipes automatically. Load the recipe JSON you want to test into the fake world's recipe manager first.

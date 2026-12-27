@@ -26,4 +26,4 @@ General setup that is not Forge-specific is in [Project setup](../project-setup.
 
 | Folder                  | Covers                                                            |
 |-------------------------|-------------------------------------------------------------------|
-| [1.14](1.14/README.md)  | Forge for Minecraft 1.14: containers, registries, and testing     |
+| [1.14](1.14/README.md)  | Forge for Minecraft 1.14: containers, registries, testing, and running Gradle on Java 8 |

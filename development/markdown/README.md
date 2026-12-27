@@ -1,0 +1,29 @@
+# Markdown
+
+Rules for writing and linting Markdown documentation. Config file locations and the list of lint exceptions belong in each project's own docs.
+
+## Writing
+
+Documentation must be objective, small, and checkable. The writing rules are owned by this repository's [AGENTS.md](../../AGENTS.md):
+
+- [Writing style: facts with sources](../../AGENTS.md#writing-style-facts-with-sources): state verifiable facts, give a source for each, and mark anything unverified.
+- [Keep files small and focused](../../AGENTS.md#keep-files-small-and-focused): one point per page, summaries in root files, detail in linked sub-files.
+- [Reference documents for sources](../../AGENTS.md#reference-documents-for-sources): link large sources through a reference document instead of the source URL.
+
+A project that uses these pages follows the same rules for its own docs, unless its docs say otherwise.
+
+## Linting
+
+Source: the lint setup of a project that uses `markdownlint-cli2`, read 2026-12-27. The rules below are conventions drawn from it; they do not describe the tool in general.
+
+- Run the project's Markdown lint task after editing any Markdown file, and fix what it reports.
+- Write Markdown that passes the standard rule set even when a project relaxes some rules: one top-level heading per file, blank lines around headings, lists, and fenced code blocks, a language or `text` on every fenced code block, a trailing newline, and consistently formatted tables.
+- Add an exception only for a file whose existing format cannot reasonably change. Make it a narrowly filtered, file-specific override, not a global rule change.
+- Do not rely on inline suppression comments. A project may disable them, in which case they have no effect.
+- Exclude local-only folders (notes, scratch work, build output) from linting so private notes do not fail the check.
+
+## Suspicious characters
+
+- A project can lint for control characters and invisible or directional Unicode characters. Such characters can come from pasted text.
+- When the check flags a file, remove the character. Do not add an exception.
+- Paste text from other tools carefully, and treat the check as a focused character test, not a guarantee against every rendering problem.

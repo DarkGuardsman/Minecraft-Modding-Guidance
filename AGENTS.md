@@ -37,6 +37,18 @@ Documentation here must be objective and fact driven. Every claim should be some
 - When a fact is confirmed later, replace the marker with the confirmed statement and its source. When a statement turns out to be wrong, correct it and keep the source for the correction.
 - If sources disagree, follow [Conflicting guidance](#conflicting-guidance) instead of choosing silently.
 
+### Keep files small and focused
+
+Large files fill an AI's context and overwhelm human readers. Keep each file small so a reader gets the guidance quickly without loading unrelated detail.
+
+- One point per file. A page covers a single topic and gives the quick information a reader needs for it.
+- Move detail out. When a topic needs more depth, put the detail in sub-files grouped in a folder named for the topic, and link to them from the page where a reader needs them.
+- Root files are summaries. A `README.md` or other root file of a folder gives short bullet points, each linking to the page that holds the detail. It does not repeat that detail.
+- Split a file when it covers more than one point or when a reader has to scroll past material they do not need. Add the new pages to the `README.md` index of their folder.
+- Link instead of copying. Refer to the page that owns a fact rather than restating it, so there is one place to correct it.
+- Size limits: 2,000 tokens for an index file (`README.md`, `AGENTS.md`, or a root file such as `INDEX.md`) and 10,000 tokens for any other page. These are a maintainer-set starting point. See [Context budget](development/agent-workflow/context-budget.md).
+- Use sub-agents to search and summarize instead of reading many pages in one context. See [Use sub-agents to protect context](development/agent-workflow/context-budget.md#use-sub-agents-to-protect-context).
+
 ### Reference documents for sources
 
 A small source is a single short page or a single section that a reader can open and check in a minute. Link to it directly. A non-small source is anything larger, such as a documentation site, a source repository, a specification, or a long article. Each non-small source gets a reference document under [references](references/README.md), and other pages link to that document instead of the source URL.

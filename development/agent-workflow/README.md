@@ -6,6 +6,7 @@ How coding agents and contributors decide which guidance to follow, and how they
 |------------------------------|-------------------------------------------------------------------------------------------------|
 | [agents-md.md](agents-md.md) | Creating `AGENTS.md` for a new project, and keeping it and other agent files from going stale   |
 | [work-log.md](work-log.md)   | The local work log, local-only notes, and what to record in them                                |
+| [context-budget.md](context-budget.md) | File size limits in tokens, and using sub-agents to search and summarize                |
 
 ## Stop if the guidance repository is missing
 
@@ -36,7 +37,10 @@ Find the row for each kind of file you will edit, read those pages first, and re
 | Container menus, slots, or inventory screens             | The containers page for the loader and version under `minecraft/`                                                     |
 | Custom recipes in code                                   | The recipes page for the loader under `minecraft/`                                                                    |
 | Build scripts and dependency setup                       | The build-script page for the loader under `minecraft/`                                                               |
-| Markdown, comments, or other text-only files             | No code rules. Skip the test-driven workflow. Follow the project's own documentation and lint rules                   |
+| Markdown, comments, or other text-only files             | No code rules. Skip the test-driven workflow. Read [Markdown](../markdown/README.md), which links the writing rules (facts with sources, small files, reference documents), and follow the project's own documentation and lint rules |
+| Git hooks or hook scripts                                | [Git hooks](../git-hooks/README.md), plus [Conventional Commits](../conventional-commits/README.md) for a `commit-msg` hook |
+| Formatter or static analysis configuration, suppressions | [Static analysis and formatting](../java/static-analysis.md)                                                          |
+| Manual test playbooks or in-game UI testing              | [Test playbooks](../testing/playbooks.md) and [Minecraft Mod MCP UI testing](../../minecraft/mcp-ui-testing.md)       |
 
 Apply the [test-driven workflow](../testing/README.md#test-driven-workflow) whenever the row says production source, test source, build scripts, or generators. Do not apply it to text-only changes.
 
