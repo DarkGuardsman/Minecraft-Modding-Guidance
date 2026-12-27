@@ -28,6 +28,7 @@ Layout rules:
 
 - Read the relevant pages before changing code or tests. If a project's own guide disagrees with a page here, the project guide wins for that project.
 - Agents working in other projects must treat this repository as read-only. Propose changes to a human instead of pushing them.
+- A project that relies on these pages must not be worked on without them. If this repository is missing from the location the project names, agents stop and tell the user instead of guessing the rules. See [Stop if the guidance repository is missing](development/agent-workflow/README.md#stop-if-the-guidance-repository-is-missing).
 
 ### Conflicting guidance
 

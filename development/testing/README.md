@@ -13,14 +13,21 @@ Use the test pyramid as a guide to fast feedback and confidence, not as a strict
 - Use a smaller number of higher-level UI or end-to-end tests for important user workflows. They are valuable for coverage across layers, but tend to be slower and more costly to diagnose; do not use them in place of focused tests for individual rules.
 - Choose the least costly test level that can prove the behavior in question. Some framework or game behavior specifically requires an integration test, even if a unit test would be faster.
 
-## Write the test first
+## Test-driven workflow
 
-For behavior changes and bug fixes, use test-driven development:
+All code changes, both bug fixes and new features, follow test-driven development (TDD):
 
-1. Write a test that describes the expected behavior before changing production code.
-2. Run it and confirm it fails for the intended reason; a test that fails because its setup is broken is not a useful reproduction.
-3. Make the smallest production change that makes the test pass.
-4. Run the test again, then refactor if needed while keeping it green.
+1. Write or update a failing test first that reproduces the bug or specifies the new behavior.
+2. Run the test and confirm it fails for the expected reason. A test that fails because its setup is broken, or because of a compile error, is not a useful reproduction.
+3. Implement the minimal change required to make the test pass.
+4. Run the test suite again and confirm it passes.
+5. Refactor if needed, keeping the tests green.
+
+Only skip writing a test when it is genuinely impractical, for example a trivial typo fix or a change that touches no executable code. State the reason explicitly in the work log or final report when you skip it.
+
+### When it applies
+
+TDD applies when a change alters executable behavior: production source, scripts, build logic, and generators. It does not apply to changes that cannot be covered by a test, such as Markdown documentation, comments, or text-only resources. Do not write tests for those, and do not load this page just to edit them. The [rules index](../agent-workflow/README.md#which-pages-apply) lists which pages apply to which kind of file.
 
 ## Keep each test focused
 
