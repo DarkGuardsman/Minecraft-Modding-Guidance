@@ -10,11 +10,13 @@ This repository holds shared, project-independent guidance for developing mods. 
 |------------------------------------------------|-----------------------------------------------------------------------------|
 | [development](development/README.md)           | General tool and coding guidance, organized by language or tool             |
 | [minecraft](minecraft/README.md)               | Modding knowledge that is not universal, organized by loader and version    |
+| [references](references/README.md)             | One reference document per non-small source: what it is, when it was read, and corrections |
 
 Layout rules:
 
 - `development/{language-or-tool}` for guidance that applies to any project, for example `development/java` or `development/junit5`.
 - `minecraft/{loader}/{version}` for modding knowledge that depends on the loader or Minecraft version, for example `minecraft/forge/1.14`.
+- `references` for reference documents about sources, see [Reference documents for sources](#reference-documents-for-sources).
 - Each folder has a `README.md` that indexes its pages. Keep pages as plain Markdown with relative links so they can later be published as a static site.
 
 ## Working on this repository
@@ -23,6 +25,35 @@ Layout rules:
 - Do not copy project-specific names or version numbers into these pages. Say "read the build file" rather than naming a version.
 - Keep version-specific Forge or Minecraft details under `minecraft/`, because APIs differ between Minecraft versions.
 - When adding a page, link it from the `README.md` index of its folder. When adding a folder, add a `README.md` to it and link it from the parent index.
+
+### Writing style: facts with sources
+
+Documentation here must be objective and fact driven. Every claim should be something a reader can check.
+
+- State facts, not opinions or impressions. Avoid vague wording such as "usually", "probably", "should work", or "I think" unless the page also says what is uncertain.
+- Give a source for each fact: a link to the official documentation, the relevant source code (name the version, tag, or commit), or a note on how it was verified, such as a build or test result in the project.
+- Do not guess. If something is not known or has not been verified, write it down as such, for example `Unknown`, `Needs confirmation`, or `Unverified`, and say what would confirm it.
+- Keep unconfirmed statements clearly separate from confirmed facts, so a reader never mistakes a guess for a fact. Do not present assumptions, recalled behavior, or inferences from earlier versions as established.
+- When a fact is confirmed later, replace the marker with the confirmed statement and its source. When a statement turns out to be wrong, correct it and keep the source for the correction.
+- If sources disagree, follow [Conflicting guidance](#conflicting-guidance) instead of choosing silently.
+
+### Reference documents for sources
+
+A small source is a single short page or a single section that a reader can open and check in a minute. Link to it directly. A non-small source is anything larger, such as a documentation site, a source repository, a specification, or a long article. Each non-small source gets a reference document under [references](references/README.md), and other pages link to that document instead of the source URL.
+
+A reference document records:
+
+- The source: its name, URL, and the version, tag, or commit that was read.
+- How it was referenced: for example read online, read from a clone at a commit, or confirmed by a build or test.
+- When it was referenced: the date, with a new dated entry each time the source is read again.
+- Corrections to the source: each error, gap, or disagreement found, with the date, how it was verified, and the correct statement.
+
+Rules:
+
+- Before citing a non-small source, check [references](references/README.md) for an existing document. If there is none, create one and add it to the index before linking to it.
+- In other pages, link to the reference document and name the part of the source you rely on, such as a section, file path, or class. The reference document holds the source URL.
+- When a source is found to be wrong, record the correction in its reference document, not only in the page that found it. Pages that rely on the source link to the same document, so the correction is visible to all of them.
+- Do not use the source URL directly in other pages, except in the reference document itself and in the index of its folder.
 
 ## How projects use this repository
 

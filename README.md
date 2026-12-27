@@ -10,5 +10,6 @@ This repository holds shared, project-independent guidance. Project-specific fac
 |------------------------------------------------|-----------------------------------------------------------------------------|
 | [development](development/README.md)           | General tool and coding guidance, organized by language or tool             |
 | [minecraft](minecraft/README.md)               | Modding knowledge that is not universal, organized by loader and version    |
+| [references](references/README.md)             | One reference document per non-small source: what it is, when it was read, and corrections |
 
 For layout rules, how to work on this repository, and how other projects should use it, see [AGENTS.md](AGENTS.md).
