@@ -9,6 +9,7 @@ How to write the entry file that coding agents read first in a project, and how 
 - **Point, do not copy.** Name the file that holds a fact (version, command, policy, layout) instead of repeating its value. A copied value is wrong the day the source changes.
 - **Keep it short.** Agents load the whole file for every task. Put only what is needed for every task here, and link to the rest.
 - **Narrow by task.** Map the project's folders to the guidance pages that apply, so an agent editing Markdown does not load code rules, and an agent editing code does not skip the test-driven workflow. See [Which pages apply](README.md#which-pages-apply).
+- **Write for the reader's task.** Use descriptive headings and task-oriented procedures where appropriate. See [Writing for people and AI agents](../markdown/writing-for-humans-and-ai.md).
 - **One source per fact.** If a rule belongs to every project, it lives in the shared repository. If it is only true for this project, it lives in the project's docs. `AGENTS.md` links to either.
 - **Stop when the shared rules are missing.** `AGENTS.md` must tell agents to stop and report to the user if the shared guidance repository is not found, instead of continuing without it. See [Stop if the guidance repository is missing](README.md#stop-if-the-guidance-repository-is-missing).
 - **Write for verification.** Every command, path, and link in the file must be something an agent can run or open and check.

@@ -39,7 +39,7 @@ Documentation here must be objective and fact driven. Every claim should be some
 
 ### Keep files small and focused
 
-Large files fill an AI's context and overwhelm human readers. Keep each file small so a reader gets the guidance quickly without loading unrelated detail.
+Keep each file focused so readers can find the relevant guidance without scanning unrelated detail. Shape pages around the reader's task; see [Writing for people and AI agents](development/markdown/writing-for-humans-and-ai.md). The size limits below are maintainer-set starting points, not universal thresholds; see [Context budget](development/agent-workflow/context-budget.md).
 
 - One point per file. A page covers a single topic and gives the quick information a reader needs for it.
 - Move detail out. When a topic needs more depth, put the detail in sub-files grouped in a folder named for the topic, and link to them from the page where a reader needs them.

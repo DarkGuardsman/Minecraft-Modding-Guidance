@@ -8,10 +8,13 @@ Add one row per document when you create it.
 
 | Reference document                                  | Source                                                                  |
 |-----------------------------------------------------|-------------------------------------------------------------------------|
+| [agents-md-format.md](agents-md-format.md)          | AGENTS.md open format: agent instructions that complement README files  |
 | [git-hooks-manual.md](git-hooks-manual.md)          | Git manual page "Hooks used by Git" (`githooks`)                        |
+| [google-developer-style-guide.md](google-developer-style-guide.md) | Google developer documentation style guide: headings                    |
 | [intellij-idea-2026.3.md](intellij-idea-2026.3.md) | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP |
 | [java-se-api-documentation.md](java-se-api-documentation.md) | Java SE API documentation: `Objects`, `Optional`, `List`                 |
 | [java-tutorials.md](java-tutorials.md)              | The Java Tutorials: exceptions, try-with-resources, immutable objects, raw types |
+| [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md) | Microsoft Style Guide: step-by-step procedures                            |
 | [owasp-developer-guide.md](owasp-developer-guide.md) | OWASP Developer Guide: leveraging security frameworks and libraries      |
 | [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md) | OWASP Logging Cheat Sheet: data to exclude from logs                     |
 | [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                     |

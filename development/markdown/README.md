@@ -9,6 +9,7 @@ Documentation must be objective, small, and checkable. The writing rules are own
 - [Writing style: facts with sources](../../AGENTS.md#writing-style-facts-with-sources): state verifiable facts, give a source for each, and mark anything unverified.
 - [Keep files small and focused](../../AGENTS.md#keep-files-small-and-focused): one point per page, summaries in root files, detail in linked sub-files.
 - [Reference documents for sources](../../AGENTS.md#reference-documents-for-sources): link large sources through a reference document instead of the source URL.
+- [Writing for people and AI agents](writing-for-humans-and-ai.md): organize content around the reader's goal, make pages navigable, and keep agent guidance complementary to human-facing documentation.
 
 A project that uses these pages follows the same rules for its own docs, unless its docs say otherwise.
 
