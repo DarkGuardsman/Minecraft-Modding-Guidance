@@ -9,6 +9,7 @@ General guidance for any project, grouped by language or tool. Nothing here depe
 | [junit5](junit5/README.md)                             | JUnit 5 naming, organization, `@Nested`, `@DisplayName`, `@Tag`, parameterized tests        |
 | [conventional-commits](conventional-commits/README.md) | Commit message format, types, scopes, and breaking-change markers                           |
 | [git-hooks](git-hooks/README.md)                       | Storing and enabling Git hooks, staged-only checks, and what Git does with a hook           |
+| [intellij](intellij/README.md)                         | Working with IntelliJ IDEA inspection findings through IDE integrations                     |
 | [markdown](markdown/README.md)                         | Writing rules for documentation (facts with sources, small files, reference documents) and Markdown linting |
 | [agent-workflow](agent-workflow/README.md)             | Which pages apply to which files, creating and maintaining `AGENTS.md`, work logs, and local-only notes; [context budget](agent-workflow/context-budget.md) for file size limits and sub-agents |
 

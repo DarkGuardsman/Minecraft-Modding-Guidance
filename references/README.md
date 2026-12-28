@@ -6,10 +6,11 @@ One reference document per non-small source (a documentation site, a source repo
 
 Add one row per document when you create it.
 
-| Reference document                               | Source                                                                  |
-|--------------------------------------------------|-------------------------------------------------------------------------|
-| [git-hooks-manual.md](git-hooks-manual.md)       | Git manual page "Hooks used by Git" (`githooks`)                         |
-| [testkit-forge-docs.md](testkit-forge-docs.md)   | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)       |
+| Reference document                                  | Source                                                                  |
+|-----------------------------------------------------|-------------------------------------------------------------------------|
+| [git-hooks-manual.md](git-hooks-manual.md)          | Git manual page "Hooks used by Git" (`githooks`)                        |
+| [intellij-idea-2026.3.md](intellij-idea-2026.3.md) | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP |
+| [testkit-forge-docs.md](testkit-forge-docs.md)      | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)       |
 
 ## Reference document format
 
