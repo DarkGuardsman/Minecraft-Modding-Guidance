@@ -24,6 +24,7 @@ Add one row per document when you create it.
 | [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                                                  |
 | [pep-0008.md](pep-0008.md)                                                         | PEP 8: Style Guide for Python Code                                                                    |
 | [pep-0257.md](pep-0257.md)                                                         | PEP 257: Docstring Conventions                                                                        |
+| [prettier.md](prettier.md)                                                         | Prettier: code formatting and Markdown prose wrapping                                                 |
 | [python-documentation.md](python-documentation.md)                                 | Python 3.15.3 documentation: `typing`, `venv`, `unittest`, CLI, files, processes, logging, and errors |
 | [python-packaging-user-guide.md](python-packaging-user-guide.md)                   | Python Packaging User Guide: writing `pyproject.toml`                                                 |
 | [pytest-documentation.md](pytest-documentation.md)                                 | pytest documentation: good integration practices                                                      |

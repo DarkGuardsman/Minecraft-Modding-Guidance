@@ -1,7 +1,7 @@
 # Markdown
 
-Rules for writing and linting Markdown documentation. Config file locations and
-the list of lint exceptions belong in each project's own docs.
+Rules for writing, formatting, and linting Markdown documentation. Config file
+locations and the list of lint exceptions belong in each project's own docs.
 
 ## Writing
 
@@ -20,6 +20,18 @@ owned by this repository's [AGENTS.md](../../AGENTS.md):
 
 A project that uses these pages follows the same rules for its own docs, unless
 its docs say otherwise.
+
+## Formatting
+
+This repository uses [`Prettier`](../../references/prettier.md) `v3.10.3`. Run
+`npm run format:md` to format Markdown files. Run `npm run check:md-format` to
+check formatting without changing files; CI runs this check on pushes and pull
+requests.
+
+- The configuration is in [`.prettierrc.json`](../../.prettierrc.json). It sets
+  `printWidth` to 80 and `proseWrap` to `preserve`. Prettier does not reflow
+  prose to fit the print width or change its existing line wrapping.
+- `.prettierignore` excludes build output and local-only folders from formatting.
 
 ## Linting
 

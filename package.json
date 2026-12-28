@@ -2,10 +2,13 @@
   "name": "minecraft-modding-guidance",
   "private": true,
   "scripts": {
+    "format:md": "prettier --write \"**/*.md\"",
+    "check:md-format": "prettier --check \"**/*.md\"",
     "lint:md": "markdownlint-cli2"
   },
   "devDependencies": {
-    "markdownlint-cli2": "0.25.0"
+    "markdownlint-cli2": "0.25.0",
+    "prettier": "3.10.3"
   },
   "overrides": {
     "katex": "0.18.2"
