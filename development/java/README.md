@@ -2,6 +2,16 @@
 
 General Java coding practices. Follow the K.I.S.S. principle: prefer the simplest design that clearly meets the requirement, and avoid unnecessary abstraction, indirection, or general-purpose frameworks.
 
+## Topic pages
+
+- [Errors and resources](errors-and-resources.md): exception types, catching, try-with-resources.
+- [Nullness and contracts](nullness-and-contracts.md): input validation, `Optional`.
+- [Mutability and ownership](mutability-and-ownership.md): immutable objects, defensive copies.
+- [Collections, generics, and equality](collections-generics-and-equality.md): raw types, `equals`, `hashCode`.
+- [Concurrency](concurrency.md): shared state, thread-safety documentation.
+- [Decoupling and reuse](decoupling-and-reuse.md): coupling, interfaces, composition, reuse.
+- [Patterns and anti-patterns](patterns-and-anti-patterns.md): practices checklist, anti-patterns, code smells.
+
 ## Focus classes and methods
 
 - Give each class one clear core responsibility. Keep its fields and behavior cohesive around that objective rather than combining unrelated concerns in one class.
