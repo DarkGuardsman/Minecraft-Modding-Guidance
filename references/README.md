@@ -1,39 +1,54 @@
 # References
 
-One reference document per non-small source (a documentation site, a source repository, a specification, a long article). Pages elsewhere in this repository link to the reference document, not to the source directly. For the rules, see [Reference documents for sources](../AGENTS.md#reference-documents-for-sources).
+One reference document per non-small source (a documentation site, a source
+repository, a specification, a long article). Pages elsewhere in this repository
+link to the reference document, not to the source directly. For the rules, see
+[Reference documents for sources](../AGENTS.md#reference-documents-for-sources).
 
 ## Index
 
 Add one row per document when you create it.
 
-| Reference document                                  | Source                                                                  |
-|-----------------------------------------------------|-------------------------------------------------------------------------|
-| [agents-md-format.md](agents-md-format.md)          | AGENTS.md open format: agent instructions that complement README files  |
-| [git-hooks-manual.md](git-hooks-manual.md)          | Git manual page "Hooks used by Git" (`githooks`)                        |
-| [google-developer-style-guide.md](google-developer-style-guide.md) | Google developer documentation style guide: headings                    |
-| [intellij-idea-2026.3.md](intellij-idea-2026.3.md) | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP |
-| [java-se-api-documentation.md](java-se-api-documentation.md) | Java SE API documentation: `Objects`, `Optional`, `List`                 |
-| [java-tutorials.md](java-tutorials.md)              | The Java Tutorials: exceptions, try-with-resources, immutable objects, raw types |
-| [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md) | Microsoft Style Guide: step-by-step procedures                            |
-| [owasp-developer-guide.md](owasp-developer-guide.md) | OWASP Developer Guide: leveraging security frameworks and libraries      |
-| [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md) | OWASP Logging Cheat Sheet: data to exclude from logs                     |
-| [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                     |
-| [pep-0008.md](pep-0008.md)                          | PEP 8: Style Guide for Python Code                                      |
-| [pep-0257.md](pep-0257.md)                          | PEP 257: Docstring Conventions                                          |
-| [python-documentation.md](python-documentation.md)   | Python 3.15.3 documentation: `typing`, `venv`, `unittest`, CLI, files, processes, logging, and errors |
-| [python-packaging-user-guide.md](python-packaging-user-guide.md) | Python Packaging User Guide: writing `pyproject.toml`       |
-| [pytest-documentation.md](pytest-documentation.md)   | pytest documentation: good integration practices                       |
-| [refactoring-guru-code-smells.md](refactoring-guru-code-smells.md) | Refactoring Guru: code smell catalog and Duplicate Code          |
-| [testkit-forge-docs.md](testkit-forge-docs.md)      | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)       |
+| Reference document                                                                 | Source                                                                                                |
+| ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [agents-md-format.md](agents-md-format.md)                                         | AGENTS.md open format: agent instructions that complement README files                                |
+| [git-hooks-manual.md](git-hooks-manual.md)                                         | Git manual page "Hooks used by Git" (`githooks`)                                                      |
+| [google-developer-style-guide.md](google-developer-style-guide.md)                 | Google developer documentation style guide: headings                                                  |
+| [intellij-idea-2026.3.md](intellij-idea-2026.3.md)                                 | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP                              |
+| [java-se-api-documentation.md](java-se-api-documentation.md)                       | Java SE API documentation: `Objects`, `Optional`, `List`                                              |
+| [java-tutorials.md](java-tutorials.md)                                             | The Java Tutorials: exceptions, try-with-resources, immutable objects, raw types                      |
+| [markdownlint-cli2.md](markdownlint-cli2.md)                                       | `markdownlint-cli2`: command-line Markdown linting                                                    |
+| [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md)         | Microsoft Style Guide: step-by-step procedures                                                        |
+| [owasp-developer-guide.md](owasp-developer-guide.md)                               | OWASP Developer Guide: leveraging security frameworks and libraries                                   |
+| [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md)                       | OWASP Logging Cheat Sheet: data to exclude from logs                                                  |
+| [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                                                  |
+| [pep-0008.md](pep-0008.md)                                                         | PEP 8: Style Guide for Python Code                                                                    |
+| [pep-0257.md](pep-0257.md)                                                         | PEP 257: Docstring Conventions                                                                        |
+| [python-documentation.md](python-documentation.md)                                 | Python 3.15.3 documentation: `typing`, `venv`, `unittest`, CLI, files, processes, logging, and errors |
+| [python-packaging-user-guide.md](python-packaging-user-guide.md)                   | Python Packaging User Guide: writing `pyproject.toml`                                                 |
+| [pytest-documentation.md](pytest-documentation.md)                                 | pytest documentation: good integration practices                                                      |
+| [refactoring-guru-code-smells.md](refactoring-guru-code-smells.md)                 | Refactoring Guru: code smell catalog and Duplicate Code                                               |
+| [testkit-forge-docs.md](testkit-forge-docs.md)                                     | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)                                    |
 
 ## Reference document format
 
-Name the file after the source, in lowercase with hyphens, for example `{source-name}.md`. Each document has these sections:
+Name the file after the source, in lowercase with hyphens, for example
+`{source-name}.md`. Each document has these sections:
 
-- **Source**: the name and the URL of the source, and the version, tag, or commit it was read at. If the source has no version, say so.
-- **How it was referenced**: how the information was obtained, for example read online, cloned and read at a commit, or confirmed with a build or test in a project.
-- **When it was referenced**: the date the source was read (`YYYY-MM-DD`). Add a new dated entry each time the source is read again; do not overwrite earlier dates.
-- **What it was used for**: the pages in this repository that rely on it, linked with relative links.
-- **Corrections**: each known error, gap, or disagreement in the source, with the date it was found, how it was verified, and the correct statement. Write `None known` if there are none.
+- **Source**: the name and the URL of the source, and the version, tag, or
+  commit it was read at. If the source has no version, say so.
+- **How it was referenced**: how the information was obtained, for example read
+  online, cloned and read at a commit, or confirmed with a build or test in a
+  project.
+- **When it was referenced**: the date the source was read (`YYYY-MM-DD`). Add a
+  new dated entry each time the source is read again; do not overwrite earlier
+  dates.
+- **What it was used for**: the pages in this repository that rely on it, linked
+  with relative links.
+- **Corrections**: each known error, gap, or disagreement in the source, with
+  the date it was found, how it was verified, and the correct statement. Write
+  `None known` if there are none.
 
-Keep unconfirmed statements marked as `Unknown`, `Needs confirmation`, or `Unverified`, as described in [Writing style: facts with sources](../AGENTS.md#writing-style-facts-with-sources).
+Keep unconfirmed statements marked as `Unknown`, `Needs confirmation`, or
+`Unverified`, as described in
+[Writing style: facts with sources](../AGENTS.md#writing-style-facts-with-sources).

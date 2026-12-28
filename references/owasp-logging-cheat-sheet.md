@@ -8,7 +8,8 @@
 
 ## How it was referenced
 
-Read online. Reviewed the “Data to exclude” section through the indexed section text.
+Read online. Reviewed the “Data to exclude” section through the indexed section
+text.
 
 ## When it was referenced
 
@@ -16,7 +17,8 @@ Read online. Reviewed the “Data to exclude” section through the indexed sect
 
 ## What it was used for
 
-- [Python scripts and tools](../development/python/scripts-and-tools.md) — keeping secrets out of diagnostic logs.
+- [Python scripts and tools](../development/python/scripts-and-tools.md) —
+  keeping secrets out of diagnostic logs.
 
 ## Corrections
 

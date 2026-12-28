@@ -14,7 +14,9 @@ JetBrains IntelliJ IDEA Help, version 2026.3:
 
 ## How it was referenced
 
-Read online using JetBrains' versioned IntelliJ IDEA Help pages. The `get_file_problems` access note was also checked against the IDE integration available in the working session.
+Read online using JetBrains' versioned IntelliJ IDEA Help pages. The
+`get_file_problems` access note was also checked against the IDE integration
+available in the working session.
 
 ## When it was referenced
 

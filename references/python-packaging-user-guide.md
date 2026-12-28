@@ -8,7 +8,8 @@
 
 ## How it was referenced
 
-Read online. Reviewed the description of `pyproject.toml`, the project metadata and dependency fields, and `requires-python`.
+Read online. Reviewed the description of `pyproject.toml`, the project metadata
+and dependency fields, and `requires-python`.
 
 ## When it was referenced
 

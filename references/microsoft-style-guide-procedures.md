@@ -3,12 +3,14 @@
 ## Source
 
 - Name: Microsoft Style Guide, "Writing step-by-step instructions".
-- URL: <https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions>
+- URL:
+  <https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions>
 - Version: No version stated; page last updated 2026-04-02.
 
 ## How it was referenced
 
-Read online. The sections "Scannability", "Multiple-step procedures", and "Tips for writing steps" were read.
+Read online. The sections "Scannability", "Multiple-step procedures", and "Tips
+for writing steps" were read.
 
 ## When it was referenced
 

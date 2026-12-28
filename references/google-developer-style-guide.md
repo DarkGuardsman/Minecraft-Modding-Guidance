@@ -8,7 +8,8 @@
 
 ## How it was referenced
 
-Read online. The sections "Heading and title text" and "Hierarchy and structure" were read.
+Read online. The sections "Heading and title text" and "Hierarchy and structure"
+were read.
 
 ## When it was referenced
 

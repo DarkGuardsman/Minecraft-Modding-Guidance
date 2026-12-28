@@ -8,7 +8,8 @@
 
 ## How it was referenced
 
-Read online. Reviewed the sections on virtual environments, test discovery, and test layout.
+Read online. Reviewed the sections on virtual environments, test discovery, and
+test layout.
 
 ## When it was referenced
 
@@ -16,7 +17,8 @@ Read online. Reviewed the sections on virtual environments, test discovery, and 
 
 ## What it was used for
 
-- [Python testing](../development/python/testing.md) — virtual environments, test discovery, and layout.
+- [Python testing](../development/python/testing.md) — virtual environments,
+  test discovery, and layout.
 
 ## Corrections
 
