@@ -1,0 +1,41 @@
+{
+  "config": {
+    "default": true
+  },
+  "globs": ["**/*.md"],
+  "ignores": [
+    "**/build/**",
+    "**/node_modules/**",
+    "**/notes/**",
+    "**/scratch/**",
+    "**/target/**"
+  ],
+  "gitignore": true,
+  "overrides": [
+    {
+      "filter": [
+        "AGENTS.md",
+        "development/agent-workflow/agents-md.md",
+        "development/agent-workflow/context-budget.md",
+        "development/agent-workflow/README.md",
+        "development/conventional-commits/README.md",
+        "development/intellij/2026.3.md",
+        "development/intellij/README.md",
+        "development/java/patterns-and-anti-patterns.md",
+        "development/python/README.md",
+        "development/README.md",
+        "minecraft/forge/1.14/README.md",
+        "minecraft/forge/README.md",
+        "minecraft/README.md",
+        "README.md",
+        "references/README.md"
+      ],
+      "config": {
+        "MD013": {
+          "tables": false
+        }
+      },
+      "combine": "merge"
+    }
+  ]
+}
