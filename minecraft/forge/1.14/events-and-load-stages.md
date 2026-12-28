@@ -52,9 +52,11 @@ Other events:
 - Miscellaneous mod-bus events such as `ColorHandlerEvent` and
   `ModelBakeEvent` are not parallel (Events page).
 
-## Conflict to check
+## Conflict in the documentation
 
 The Loading Stages page registers a listener with `FMLModLoadingContext`, while
-the Events page uses `FMLJavaModLoadingContext`. Both appear in the official
-documentation. Needs confirmation which class exists in the project's Forge
-version; use the one the MDK example mod uses.
+the Events page uses `FMLJavaModLoadingContext`. In the Forge source, branch
+`1.14.x`, only `FMLJavaModLoadingContext` is defined, and the example mod uses
+it. Use `FMLJavaModLoadingContext`. Source:
+[MinecraftForge source 1.14.x](../../../references/minecraftforge-source-1.14.md).
+This was checked in the source at one commit, not by building a mod.

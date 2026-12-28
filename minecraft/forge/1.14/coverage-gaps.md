@@ -63,6 +63,12 @@ project experience recorded with a build or test result.
 
 ## How to close a gap
 
+The official documentation has a Git repository with a `1.14.x` branch, so the
+"not read" pages above can be read as Markdown files from a clone instead of
+the website. See
+[Forge documentation 1.14.x](../../../references/forge-documentation-1.14.md)
+for the repository, commit and file paths.
+
 Read the page or source, record the read in the reference document, write a
 sourced page, and link it from [Forge 1.14](README.md). Follow
 [Writing style: facts with sources](../../../AGENTS.md#writing-style-facts-with-sources).
