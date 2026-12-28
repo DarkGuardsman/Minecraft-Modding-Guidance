@@ -7,7 +7,8 @@ Who may change an object, and who is responsible for it.
 - An object is immutable when its state cannot change after construction. Maximum reliance on immutable objects is widely accepted as a sound strategy for simple, reliable code. Source: [The Java Tutorials](../../references/java-tutorials.md), "Immutable Objects".
 - Immutable objects cannot be corrupted by thread interference or observed in an inconsistent state. Same source. See [Concurrency](concurrency.md).
 - Make a value type's fields `private final` and set them in the constructor. This is a convention of this repository.
-- Check the build file's language level before using newer features. `List.copyOf` exists since Java 10. Source: [Java SE API documentation](../../references/java-se-api-documentation.md), `java.util.List`. Language features such as records are not covered here: Unverified, because the `Record` Javadoc was not read.
+- Check the build file's language level before using newer features. `List.copyOf` exists since Java 10. Source: [Java SE API documentation](../../references/java-se-api-documentation.md), `java.util.List`.
+- A record is shallowly immutable: its component fields are final, but a component can refer to a mutable object. The `Record` Javadoc identifies defensive copies of mutable components as a reason to provide an explicit canonical constructor. Source: [Java SE API documentation](../../references/java-se-api-documentation.md), `java.lang.Record`.
 
 ## Do not leak internal state
 

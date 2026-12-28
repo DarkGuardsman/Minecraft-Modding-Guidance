@@ -17,10 +17,11 @@ These are conventions of this repository. Unverified: they were not checked agai
 
 ## `equals` and `hashCode`
 
-Needs confirmation: the contract below is the commonly quoted `Object` Javadoc contract. The `Object` page was not read directly; see the correction in [Java SE API documentation](../../references/java-se-api-documentation.md). Confirm it for the project's Java version.
+The Java SE 21 [`Object.equals`](../../references/java-se-api-documentation.md) and [`Object.hashCode`](../../references/java-se-api-documentation.md) Javadoc specifies these contracts. Check the project's Java version if it differs.
 
-- `equals` is reflexive, symmetric, transitive, and consistent, and `x.equals(null)` is `false`.
-- Objects that are equal must have equal hash codes. Override `hashCode` whenever `equals` is overridden.
-- Use the same fields in both methods.
-- Do not use fields that change after the object is stored in a hash-based collection; the object can then no longer be found.
+- `equals` is reflexive, symmetric, transitive, and consistent, and `x.equals(null)` is `false`. Source: Java SE API documentation reference, `Object.equals`.
+- Equal objects must have equal hash codes. An object's hash code must stay consistent during an application execution when the information used in `equals` comparisons has not changed; unequal objects may have the same hash code. Source: Java SE API documentation reference, `Object.hashCode`.
+- Generally override `hashCode` whenever overriding `equals`. Source: Java SE API documentation reference, `Object.hashCode` API note.
+- Repository convention: base both methods on the same equality-relevant state, and avoid changing that state while an object is used as a key in a hash-based collection.
 - Define value equality only for value types. Do not override `equals` on a class with identity semantics, such as a block entity or a registry entry. This is a convention of this repository.
+- A record's implicitly provided `equals` compares corresponding components; its `hashCode` is derived from component hashes, but the exact algorithm is unspecified. Source: [Java SE API documentation](../../references/java-se-api-documentation.md), `java.lang.Record`.

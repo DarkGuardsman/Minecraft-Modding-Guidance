@@ -21,6 +21,7 @@ A checklist of practices to apply and smells to avoid. Each item links to the pa
 - Throwing `RuntimeException` only to avoid declaring exceptions. Source: [The Java Tutorials](../../references/java-tutorials.md).
 - A `null` `Optional`. Source: [Java SE API documentation](../../references/java-se-api-documentation.md). See [Nullness and contracts](nullness-and-contracts.md).
 - Duplicate code that performs the same job. Source: [Refactoring Guru: code smells](../../references/refactoring-guru-code-smells.md).
+- Speculative Generality: unused classes, methods, fields, or parameters added for anticipated features that were never implemented. The source lists removal or inlining refactorings and exceptions for framework functionality needed by users and test-only access. Source: [Refactoring Guru: code smells](../../references/refactoring-guru-code-smells.md).
 
 ## Anti-patterns from this repository's conventions
 
@@ -35,7 +36,7 @@ These are recorded in other pages of this repository, not from an external sourc
 
 ## Code smell catalog
 
-[Refactoring Guru: code smells](../../references/refactoring-guru-code-smells.md) groups smells as below. Use the names to search the source. Unverified: only Duplicate Code was read in detail, so check the source page for a smell's definition before you cite it in a review.
+[Refactoring Guru: code smells](../../references/refactoring-guru-code-smells.md) groups smells as below. Duplicate Code and Speculative Generality were read in detail; other individual definitions remain unchecked, so consult the source reference before relying on them in a review.
 
 | Group                        | Smells                                                                                   |
 |------------------------------|------------------------------------------------------------------------------------------|
