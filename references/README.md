@@ -10,9 +10,12 @@ Add one row per document when you create it.
 |-----------------------------------------------------|-------------------------------------------------------------------------|
 | [git-hooks-manual.md](git-hooks-manual.md)          | Git manual page "Hooks used by Git" (`githooks`)                        |
 | [intellij-idea-2026.3.md](intellij-idea-2026.3.md) | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP |
+| [owasp-developer-guide.md](owasp-developer-guide.md) | OWASP Developer Guide: leveraging security frameworks and libraries      |
+| [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md) | OWASP Logging Cheat Sheet: data to exclude from logs                     |
+| [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                     |
 | [pep-0008.md](pep-0008.md)                          | PEP 8: Style Guide for Python Code                                      |
 | [pep-0257.md](pep-0257.md)                          | PEP 257: Docstring Conventions                                          |
-| [python-documentation.md](python-documentation.md)   | Python 3.15.3 documentation: `typing`, `venv`, `unittest`, and errors   |
+| [python-documentation.md](python-documentation.md)   | Python 3.15.3 documentation: `typing`, `venv`, `unittest`, CLI, files, processes, logging, and errors |
 | [python-packaging-user-guide.md](python-packaging-user-guide.md) | Python Packaging User Guide: writing `pyproject.toml`       |
 | [pytest-documentation.md](pytest-documentation.md)   | pytest documentation: good integration practices                       |
 | [testkit-forge-docs.md](testkit-forge-docs.md)      | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)       |
