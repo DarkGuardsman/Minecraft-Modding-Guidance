@@ -22,7 +22,12 @@ Read online using JetBrains' versioned IntelliJ IDEA Help pages. The `get_file_p
 
 ## What it was used for
 
-- [IntelliJ IDEA 2026.3 inspection findings](../development/intellij/2026.3.md)
+- [IntelliJ IDEA 2026.3 guidance index](../development/intellij/2026.3.md)
+- [Whole-project inspection](../development/intellij/2026.3-whole-project-inspection.md)
+- [Command-line inspection](../development/intellij/2026.3-command-line-inspection.md)
+- [Project Errors](../development/intellij/2026.3-project-errors.md)
+- [Commit analysis](../development/intellij/2026.3-commit-analysis.md)
+- [Agent integration](../development/intellij/2026.3-agent-integration.md)
 
 ## Corrections
 
