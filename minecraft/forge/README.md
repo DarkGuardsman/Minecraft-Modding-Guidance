@@ -30,6 +30,6 @@ General setup that is not Forge-specific is in
 
 ## Versions
 
-| Folder                 | Covers                                                                                  |
-| ---------------------- | --------------------------------------------------------------------------------------- |
-| [1.14](1.14/README.md) | Forge for Minecraft 1.14: containers, registries, testing, and running Gradle on Java 8 |
+| Folder                 | Covers                                                                                                                                                        |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [1.14](1.14/README.md) | Forge for Minecraft 1.14: project structure, sides, registration, events, capabilities, networking, containers, testing, Java 8 and Gradle, and coverage gaps |
