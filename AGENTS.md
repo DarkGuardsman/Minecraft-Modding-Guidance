@@ -3,7 +3,8 @@
 Instructions for AI agents and humans working on this repository. For an
 overview of the repository, see [README.md](README.md).
 
-This repository holds shared, project-independent guidance for developing mods.
+This repository holds shared, project-independent guidance about Minecraft
+gameplay and mod development.
 It contains Markdown documentation, plus repo tooling under [tools](tools/README.md):
 a Python tool with `unittest` tests in [tools/search](tools/search/README.md). There
 is no build step; run that tool's tests as its page describes.
@@ -13,7 +14,7 @@ is no build step; run that tool's tests as its page describes.
 | Folder                               | Holds                                                                                      |
 | ------------------------------------ | ------------------------------------------------------------------------------------------ |
 | [development](development/README.md) | General tool and coding guidance, organized by language or tool                            |
-| [minecraft](minecraft/README.md)     | Modding knowledge that is not universal, organized by loader and version                   |
+| [minecraft](minecraft/README.md)     | Player-facing game knowledge and code-side modding guidance                                 |
 | [references](references/README.md)   | One reference document per non-small source: what it is, when it was read, and corrections |
 | [terms](terms/README.md)             | Names used on purpose, including informal ones such as MCP 2.0                             |
 | [tools](tools/README.md)             | Scripts for working on this repository, not documentation                                  |
@@ -24,15 +25,19 @@ Layout rules:
   documentation, and each tool folder has its own README and tests.
 - `development/{language-or-tool}` for guidance that applies to any project, for
   example `development/java` or `development/junit5`.
-- `minecraft/{loader}/{version}` for modding knowledge that depends on the
-  loader or Minecraft version, for example `minecraft/forge/1.14`.
+- `minecraft/game/{topic}.md` for player-facing information about how the game
+  is played and works, and `minecraft/code/{loader}/{version}` for code and
+  modding knowledge that depends on the loader or Minecraft version, for example
+  `minecraft/code/forge/1.14`.
 - `terms/{context}` for names this repository uses on purpose, including
   informal ones. Each context folder has an `index.md` with a table of terms
   (term, summary, details link, source link, verification status) and one short
   page per term with a quote, source, author and date; longer explanations go
   in documentation pages. See [terms](terms/README.md) and the
-  [writing rules](terms/writing-rules.md). Add a term when a page uses a name a
-  reader could misread. Context folders use `index.md` instead of `README.md`.
+  [writing rules](terms/writing-rules.md). Add terms for names, abbreviations,
+  shorthand, or context-specific words that readers outside that context may
+  not know or may misread. Context folders use `index.md` instead of
+  `README.md`.
 - `references` for reference documents about sources, see
   [Reference documents for sources](#reference-documents-for-sources).
 - Each folder has a `README.md` that indexes its pages. Keep pages as plain
@@ -45,10 +50,15 @@ Layout rules:
   not add them to these pages.
 - Do not copy project-specific names or version numbers into these pages. Say
   "read the build file" rather than naming a version.
-- Keep version-specific Forge or Minecraft details under `minecraft/`, because
+- Keep player-facing game knowledge under `minecraft/game/` and code-side,
+  version-specific Forge or Minecraft details under `minecraft/code/`, because
   APIs differ between Minecraft versions.
 - When adding a page, link it from the `README.md` index of its folder. When
   adding a folder, add a `README.md` to it and link it from the parent index.
+- When adding or revising documentation, review it for terms that readers
+  outside the subject may not know or may misread, including readers who have
+  never played Minecraft or written code. Add relevant terms under `terms/`;
+  follow its [writing rules](terms/writing-rules.md).
 
 ### Writing style: facts with sources
 
@@ -150,7 +160,8 @@ Rules:
 
 For Forge, the official documentation (<https://docs.minecraftforge.net>) and
 source code (<https://github.com/minecraftforge/minecraftforge>) are primary
-sources, listed in [minecraft/forge/README.md](minecraft/forge/README.md). They
+sources, listed in
+[minecraft/code/forge/README.md](minecraft/code/forge/README.md). They
 contain errors and gaps, so they can disagree with the pages in this repository,
 and the pages here can be wrong too. When guidance conflicts:
 
@@ -164,9 +175,9 @@ and the pages here can be wrong too. When guidance conflicts:
 
 ### Gaps between Minecraft versions
 
-Documentation under `minecraft/{loader}/{version}` is not always complete for
-every version. When a page is missing for the version you are working on, do not
-assume no documentation exists:
+Documentation under `minecraft/code/{loader}/{version}` is not always complete
+for every version. When a page is missing for the version you are working on, do
+not assume no documentation exists:
 
 - Look at the nearest earlier version folder for the same loader (for example,
   check `1.14` when working on `1.15` and `1.15` has a gap), then keep going

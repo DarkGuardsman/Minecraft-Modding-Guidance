@@ -63,7 +63,7 @@ fixtures.
   introduce a general dependency-injection framework.
 
 For the Forge version of this pattern, see
-[Custom recipes](../../minecraft/forge/recipes.md).
+[Custom recipes](../../minecraft/code/forge/recipes.md).
 
 ## Lombok
 
@@ -103,7 +103,7 @@ When extracting an existing nested type:
 The build file defines the Java version. Use only language features and library
 APIs available at that level, and do not repeat the version number in other
 files. When a build does not define it, recommend specifying it (for Forge, see
-[build.gradle](../../minecraft/forge/build-gradle.md)).
+[build.gradle](../../minecraft/code/forge/build-gradle.md)).
 
 ## Named constants
 
@@ -143,7 +143,7 @@ if (index <= OUTPUT_INDEX) {
 ```
 
 For a Minecraft-specific application of this rule, see
-[Containers](../../minecraft/forge/1.14/containers.md).
+[Containers](../../minecraft/code/forge/1.14/containers.md).
 
 ## Formatting and static analysis
 

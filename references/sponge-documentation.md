@@ -21,7 +21,7 @@ relied on.
 
 ## What it was used for
 
-- [MCP (Minecraft modding)](../terms/minecraft-modding/mcp.md)
+- [MCP (Minecraft code)](../terms/minecraft-code/mcp.md)
 
 ## Corrections
 

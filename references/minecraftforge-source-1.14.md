@@ -21,9 +21,14 @@
 Cloned and searched with `git grep` in the clone. Only the searches listed
 under "What it was used for" were run. The source was not read in full.
 
+On 2026-12-29, opened the matching-branch files named below after targeted
+searches. The clone remained at commit
+`2bfa53b05a1482255844807e52875d6c03dc48d0`.
+
 ## When it was referenced
 
 - 2026-12-28
+- 2026-12-29
 
 ## What it was used for
 
@@ -39,7 +44,21 @@ FMLModLoadingContext'` finds no definition. The only use of the name
 - `net.minecraftforge.fml.ModLoadingContext` also exists
   (`src/main/java/net/minecraftforge/fml/ModLoadingContext.java`). It was not
   read further.
-- Used by [Events and load stages on Forge 1.14](../minecraft/forge/1.14/events-and-load-stages.md).
+- Used by [Events and load stages on Forge 1.14](../minecraft/code/forge/1.14/events-and-load-stages.md).
+- `src/main/java/net/minecraftforge/fml/network/NetworkEvent.java`: `Context.getSender()`
+  is nullable and returns `ServerPlayerEntity`; `Context.enqueueWork(Runnable)`
+  schedules or immediately runs work on the logical-side work queue. Used by
+  [Networking with SimpleImpl on Forge 1.14](../minecraft/code/forge/1.14/networking.md).
+- `src/main/java/net/minecraftforge/client/model/generators/ModelProvider.java`
+  declares `registerModels()`, and
+  `src/main/java/net/minecraftforge/client/model/generators/BlockStateProvider.java`
+  declares `registerStatesAndModels()`. Used by
+  [Data generation on Forge 1.14](../minecraft/code/forge/1.14/data-generation.md).
+- `src/main/java/net/minecraftforge/common/loot/LootModifierManager.java`
+  reads the layered `forge:loot_modifiers/global_loot_modifiers.json` list;
+  `GlobalLootModifierSerializer` and `ForgeRegistries.LOOT_MODIFIER_SERIALIZERS`
+  are present, and `ForgeHooks` invokes loaded modifiers. Used by
+  [Global loot modifiers on Forge 1.14](../minecraft/code/forge/1.14/global-loot-modifiers.md).
 
 ## Corrections
 
@@ -48,3 +67,13 @@ FMLModLoadingContext'` finds no definition. The only use of the name
   that name is defined in the clone. Unverified whether the test source set
   compiles; no build was run. This is a gap in the source, not a reason to use
   that name in mods.
+- 2026-12-29: the Forge documentation's Networking, SimpleImpl sample uses
+  `EntityPlayerMP`, but `NetworkEvent.Context.getSender()` in this source commit
+  returns `ServerPlayerEntity` and is nullable. The matching Forge source also
+  provides `enqueueWork`; it does not use the sample's
+  `IThreadListener.addScheduledTask` call.
+- 2026-12-29: the Forge documentation's Model Providers page says
+  `ItemModelProvider` overrides `generateModels()`, but the matching source's
+  `ModelProvider` declares `registerModels()`. `BlockStateProvider` declares
+  `registerStatesAndModels()`. This source conflict is also recorded in the
+  [Forge documentation reference](forge-documentation-1.14.md).

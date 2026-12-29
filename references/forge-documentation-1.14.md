@@ -49,27 +49,63 @@ the fetch output, so only the visible text was relied on.
 - `networking/simpleimpl/` (Networking, SimpleImpl; the first request returned
   HTTP 429, a retry on the same day succeeded)
 
-Pages that exist in the navigation but were not read: Forge Update Checker,
-Debug Profiler, Resources, Data, Internationalization, Blocks, Animation API,
-Tile Entities, Items, Models, Rendering, Data Generation, Networking, World
-Saved Data, Recipes, Tags, Effects, Conventions (Versioning, Locations),
-Access Transformers, and Porting from 1.12 to 1.13/1.14. Requests for
-`datagen/intro/`, `utilities/tags/`, `tileentities/tileentity/` and
-`concepts/resources/` returned HTTP 429 on 2026-12-28 and were not retried.
+At the end of the initial 2026-12-28 online pass, the following navigation pages
+had not been read: Forge Update Checker, Debug Profiler, Resources, Data,
+Internationalization, Blocks, Animation API, Tile Entities, Items, Models,
+Rendering, Data Generation, Networking, World Saved Data, Recipes, Tags,
+Effects, Conventions (Versioning, Locations), Access Transformers, and Porting
+from 1.12 to 1.13/1.14. Requests for `datagen/intro/`, `utilities/tags/`,
+`tileentities/tileentity/` and `concepts/resources/` returned HTTP 429 on
+2026-12-28 and were not retried that day.
+
+- 2026-12-29: Read the listed pages from the maintained clone at commit
+  `210c0cde20f510b921f36c17d9525f92a2b7a04d`: `blocks/blocks.md`,
+  `blocks/interaction.md`, `blocks/states.md`, `items/items.md`,
+  `items/globallootmodifiers.md`, `tileentities/tileentity.md`,
+  `tileentities/tesr.md`, `datagen/intro.md`, `datagen/modelproviders.md`,
+  `concepts/resources.md`, `concepts/data.md`,
+  `concepts/internationalization.md`, `utilities/tags.md`,
+  `utilities/recipes.md`, `datastorage/worldsaveddata.md`,
+  `networking/overview.md`, `networking/entities.md`, `rendering/ister.md`,
+  `advanced/accesstransformers.md`, `models/introduction.md`, `models/files.md`,
+  `models/overrides.md`, `models/color.md`, `effects/particles.md`,
+  `effects/sounds.md`, `conventions/locations.md`,
+  `conventions/versioning.md`, `gettingstarted/autoupdate.md`, and
+  `gettingstarted/debugprofiler.md`.
 
 ## When it was referenced
 
 - 2026-12-28
+- 2026-12-29
 
 ## What it was used for
 
-- [Project structure on Forge 1.14](../minecraft/forge/1.14/project-structure.md)
-- [Sides on Forge 1.14](../minecraft/forge/1.14/sides.md)
-- [Registering content on Forge 1.14](../minecraft/forge/1.14/registering-content.md)
-- [Events and load stages on Forge 1.14](../minecraft/forge/1.14/events-and-load-stages.md)
-- [Capabilities on Forge 1.14](../minecraft/forge/1.14/capabilities.md)
-- [Networking with SimpleImpl on Forge 1.14](../minecraft/forge/1.14/networking.md)
-- [Forge 1.14 coverage gaps](../minecraft/forge/1.14/coverage-gaps.md)
+- [Project structure on Forge 1.14](../minecraft/code/forge/1.14/project-structure.md)
+- [Sides on Forge 1.14](../minecraft/code/forge/1.14/sides.md)
+- [Registering content on Forge 1.14](../minecraft/code/forge/1.14/registering-content.md)
+- [Events and load stages on Forge 1.14](../minecraft/code/forge/1.14/events-and-load-stages.md)
+- [Capabilities on Forge 1.14](../minecraft/code/forge/1.14/capabilities.md)
+- [Networking with SimpleImpl on Forge 1.14](../minecraft/code/forge/1.14/networking.md)
+- [Blocks and items on Forge 1.14](../minecraft/code/forge/1.14/blocks-and-items.md)
+- [Tile entities on Forge 1.14](../minecraft/code/forge/1.14/tile-entities.md)
+- [Data generation on Forge 1.14](../minecraft/code/forge/1.14/data-generation.md)
+- [Data packs and resources on Forge 1.14](../minecraft/code/forge/1.14/data-packs.md)
+- [Recipes on Forge 1.14](../minecraft/code/forge/1.14/recipes.md)
+- [Tags on Forge 1.14](../minecraft/code/forge/1.14/tags.md)
+- [Localization on Forge 1.14](../minecraft/code/forge/1.14/localization.md)
+- [File locations on Forge 1.14](../minecraft/code/forge/1.14/file-locations.md)
+- [Models on Forge 1.14](../minecraft/code/forge/1.14/models.md)
+- [Rendering on Forge 1.14](../minecraft/code/forge/1.14/rendering.md)
+- [Particles on Forge 1.14](../minecraft/code/forge/1.14/particles.md)
+- [Sounds on Forge 1.14](../minecraft/code/forge/1.14/sounds.md)
+- [World saved data on Forge 1.14](../minecraft/code/forge/1.14/world-saved-data.md)
+- [Entity data synchronization on Forge 1.14](../minecraft/code/forge/1.14/entity-data-sync.md)
+- [Access transformers on Forge 1.14](../minecraft/code/forge/1.14/access-transformers.md)
+- [Global loot modifiers on Forge 1.14](../minecraft/code/forge/1.14/global-loot-modifiers.md)
+- [Forge update checker on Forge 1.14](../minecraft/code/forge/1.14/update-checker.md)
+- [Debug profiler on Forge 1.14](../minecraft/code/forge/1.14/debug-profiler.md)
+- [Versioning for Forge 1.14 mods](../minecraft/code/forge/1.14/versioning.md)
+- [Forge 1.14 coverage gaps](../minecraft/code/forge/1.14/coverage-gaps.md)
 
 ## Corrections
 
@@ -106,3 +142,16 @@ Access Transformers, and Porting from 1.12 to 1.13/1.14. Requests for
 - 2026-12-28: the Getting Started page lists steps for Eclipse that end with
   "For Eclipse, run the" and no further text in the fetched output. Treat the
   step as incomplete in the source.
+- 2026-12-29: `datagen/modelproviders.md` says `ItemModelProvider` should
+  override `generateModels()`. At the matching Forge source commit,
+  `ModelProvider` declares `registerModels()` and `BlockStateProvider` declares
+  `registerStatesAndModels()`. The source conflict was checked in the local
+  Forge clone; the user chose the matching Forge source as authoritative for
+  API details. See [MinecraftForge source 1.14.x](minecraftforge-source-1.14.md).
+- 2026-12-29: the recipe JSON example has trailing commas after JSON values,
+  which are invalid JSON, and its Advancement link is an unresolved `#`
+  placeholder. Verified by reading `utilities/recipes.md` in the clone.
+- 2026-12-29: the Global Loot Modifiers page links its additional example to
+  the Forge `1.15.x` test source. Do not treat that link as a 1.14 example; the
+  relevant 1.14 implementation classes were confirmed in the matching Forge
+  source clone.

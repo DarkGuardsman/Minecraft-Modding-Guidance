@@ -26,6 +26,17 @@ terms/
 Quick info only: what the area is, the list of contexts and a link to these
 rules. Do not put term definitions in it.
 
+## Reviewing documentation for terms
+
+When adding or revising a documentation page, review it for names,
+abbreviations, shorthand, and words with a meaning specific to its subject. Ask
+whether a reader outside that subject—including someone who has never played
+Minecraft or written code—might not know the term or might misunderstand it.
+For each relevant term, add a page to the appropriate context folder and a row
+to its index. Do not add ordinary words that readers are unlikely to
+misunderstand. Follow the rules for [term pages](#term-page) and [context
+indexes](#context-indexmd) below.
+
 ## Context index.md
 
 A table with one row per term and these columns, in this order:

@@ -15,4 +15,5 @@ depends on a Minecraft version or mod loader.
 | [markdown](markdown/README.md)                         | Writing rules for documentation (facts with sources, small files, reference documents) and Markdown linting                                                                                                                                                                                                                                                                                                     |
 | [agent-workflow](agent-workflow/README.md)             | Which pages apply to which files, creating and maintaining `AGENTS.md`, work logs, and local-only notes; [context budget](agent-workflow/context-budget.md) for file size limits and sub-agents                                                                                                                                                                                                                 |
 
-Loader-specific guidance lives under [minecraft](../minecraft/README.md).
+Player-facing Minecraft information and loader-specific code guidance live under
+[minecraft](../minecraft/README.md).

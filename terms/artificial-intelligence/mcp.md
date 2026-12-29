@@ -16,6 +16,6 @@ date, such as `2026-07-28`. Source: the Model Context Protocol specification.
 - Official name: yes.
 - Related: [MCP 2.0 (AI)](mcp-2-0.md) and [Legacy MCP (AI)](legacy-mcp.md).
 - Not to be confused with
-  [MCP (Minecraft modding)](../minecraft-modding/mcp.md).
+  [MCP (Minecraft code)](../minecraft-code/mcp.md).
 - More: no documentation page yet. The
   [document search MCP server](../../tools/search/README.md) is one use of it.

@@ -19,7 +19,7 @@ not checked.
 
 ## What it was used for
 
-- [Chunk](../terms/minecraft/chunk.md)
+- [Chunk (Minecraft game)](../terms/minecraft-game/chunk.md)
 
 ## Corrections
 

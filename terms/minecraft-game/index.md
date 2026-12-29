@@ -1,0 +1,9 @@
+# Minecraft game terms
+
+Context: Minecraft game, meaning player-facing concepts about playing the game
+and how its systems work. Back to [terms](../README.md). Rules:
+[writing rules](../writing-rules.md).
+
+| Term                     | Summary                                                                                                                                  | Details           | Source                                               | Verification status |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ---------------------------------------------------- | ------------------- |
+| Chunk (Minecraft game)   | The unit the game divides a world into: a 16×16 area from the bottom of the world to the build limit, split into 16-block tall sections. | [Chunk](chunk.md) | [Minecraft Wiki](../../references/minecraft-wiki.md) | Partly verified     |

@@ -3,7 +3,8 @@
 A test playbook is a reusable, step-by-step procedure for preparing or operating
 a manual test environment. Playbooks complement automated tests. They do not
 replace assertions that can be tested reliably in code. For game UI playbooks,
-also read [Minecraft Mod MCP UI testing](../../minecraft/mcp-ui-testing.md).
+also read
+[Minecraft Mod MCP UI testing](../../minecraft/code/mcp-ui-testing.md).
 
 ## Scope and location
 

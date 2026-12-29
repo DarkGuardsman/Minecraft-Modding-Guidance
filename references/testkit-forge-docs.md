@@ -29,7 +29,7 @@ other pages in that folder were not read for this repository.
 
 ## What it was used for
 
-- [Testing on Forge 1.14](../minecraft/forge/1.14/testing.md)
+- [Testing on Forge 1.14](../minecraft/code/forge/1.14/testing.md)
 
 ## Corrections
 
