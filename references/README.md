@@ -19,8 +19,11 @@ Add one row per document when you create it.
 | [java-se-api-documentation.md](java-se-api-documentation.md)                       | Java SE API documentation: `Objects`, `Optional`, `List`                                                     |
 | [java-tutorials.md](java-tutorials.md)                                             | The Java Tutorials: exceptions, try-with-resources, immutable objects, raw types                             |
 | [markdownlint-cli2.md](markdownlint-cli2.md)                                       | `markdownlint-cli2`: command-line Markdown linting                                                           |
+| [mcp-specification.md](mcp-specification.md)                                       | Model Context Protocol specification, revision 2026-07-28: stdio, discovery, tools, resources                |
 | [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md)         | Microsoft Style Guide: step-by-step procedures                                                               |
+| [minecraft-wiki.md](minecraft-wiki.md)                                             | Minecraft Wiki page "Chunk": definition of a chunk                                                           |
 | [minecraftforge-source-1.14.md](minecraftforge-source-1.14.md)                     | MinecraftForge source repository, branch 1.14.x: mod loading context classes                                 |
+| [ollama-documentation.md](ollama-documentation.md)                                 | Ollama Local FAQ and model library pages for `nomic-embed-text` and `bge-m3`                                 |
 | [owasp-developer-guide.md](owasp-developer-guide.md)                               | OWASP Developer Guide: leveraging security frameworks and libraries                                          |
 | [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md)                       | OWASP Logging Cheat Sheet: data to exclude from logs                                                         |
 | [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                                                         |
@@ -31,6 +34,7 @@ Add one row per document when you create it.
 | [python-packaging-user-guide.md](python-packaging-user-guide.md)                   | Python Packaging User Guide: writing `pyproject.toml`                                                        |
 | [pytest-documentation.md](pytest-documentation.md)                                 | pytest documentation: good integration practices                                                             |
 | [refactoring-guru-code-smells.md](refactoring-guru-code-smells.md)                 | Refactoring Guru: code smell catalog and Duplicate Code                                                      |
+| [sponge-documentation.md](sponge-documentation.md)                                 | SpongePowered documentation page "MCP": definition of Mod Coder Pack                                         |
 | [testkit-forge-docs.md](testkit-forge-docs.md)                                     | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)                                           |
 
 ## Reference document format

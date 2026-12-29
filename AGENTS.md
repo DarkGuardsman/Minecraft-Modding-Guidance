@@ -4,7 +4,9 @@ Instructions for AI agents and humans working on this repository. For an
 overview of the repository, see [README.md](README.md).
 
 This repository holds shared, project-independent guidance for developing mods.
-It contains Markdown documentation only; there is no build or test step.
+It contains Markdown documentation, plus repo tooling under [tools](tools/README.md):
+a Python tool with `unittest` tests in [tools/search](tools/search/README.md). There
+is no build step; run that tool's tests as its page describes.
 
 ## Project layout
 
@@ -13,13 +15,24 @@ It contains Markdown documentation only; there is no build or test step.
 | [development](development/README.md) | General tool and coding guidance, organized by language or tool                            |
 | [minecraft](minecraft/README.md)     | Modding knowledge that is not universal, organized by loader and version                   |
 | [references](references/README.md)   | One reference document per non-small source: what it is, when it was read, and corrections |
+| [terms](terms/README.md)             | Names used on purpose, including informal ones such as MCP 2.0                             |
+| [tools](tools/README.md)             | Scripts for working on this repository, not documentation                                  |
 
 Layout rules:
 
+- `tools/{name}` for scripts that help work on this repository. It is not
+  documentation, and each tool folder has its own README and tests.
 - `development/{language-or-tool}` for guidance that applies to any project, for
   example `development/java` or `development/junit5`.
 - `minecraft/{loader}/{version}` for modding knowledge that depends on the
   loader or Minecraft version, for example `minecraft/forge/1.14`.
+- `terms/{context}` for names this repository uses on purpose, including
+  informal ones. Each context folder has an `index.md` with a table of terms
+  (term, summary, details link, source link, verification status) and one short
+  page per term with a quote, source, author and date; longer explanations go
+  in documentation pages. See [terms](terms/README.md) and the
+  [writing rules](terms/writing-rules.md). Add a term when a page uses a name a
+  reader could misread. Context folders use `index.md` instead of `README.md`.
 - `references` for reference documents about sources, see
   [Reference documents for sources](#reference-documents-for-sources).
 - Each folder has a `README.md` that indexes its pages. Keep pages as plain

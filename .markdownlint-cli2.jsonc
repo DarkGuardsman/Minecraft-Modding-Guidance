@@ -28,7 +28,10 @@
         "minecraft/forge/README.md",
         "minecraft/README.md",
         "README.md",
-        "references/README.md"
+        "references/README.md",
+        "terms/README.md",
+        "terms/writing-rules.md",
+        "terms/*/index.md"
       ],
       "config": {
         "MD013": {
