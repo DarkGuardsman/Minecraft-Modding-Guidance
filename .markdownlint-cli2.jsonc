@@ -31,7 +31,9 @@
         "references/README.md",
         "terms/README.md",
         "terms/writing-rules.md",
-        "terms/*/index.md"
+        "terms/*/index.md",
+        "minecraft/game/ui/**/*.md",
+        "minecraft/code/forge/1.14/ui/*.md"
       ],
       "config": {
         "MD013": {

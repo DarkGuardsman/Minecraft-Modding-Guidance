@@ -7,3 +7,7 @@ coded.
 
 Add one page per topic under `minecraft/game/`. State the Minecraft version
 when a behavior depends on it, and link each page from this index.
+
+| Topic                          | Covers                            |
+| ------------------------------ | --------------------------------- |
+| [User interface](ui/README.md) | Screens, slots, HUD, and overlays |
