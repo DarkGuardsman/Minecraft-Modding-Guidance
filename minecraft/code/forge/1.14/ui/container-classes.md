@@ -57,6 +57,28 @@ slots come first, then main inventory, then hotbar. The exception:
 | `PlayerContainer`    | 0 result, 1-4 grid, 5-8 armor, 9-35 main, 36-44 hotbar, 45 offhand |
 | `WorkbenchContainer` | 0 result, 1-9 grid, 10-36 main, 37-45 hotbar                       |
 
+## Furnace-style menu slots
+
+`FurnaceContainer`, `BlastFurnaceContainer`, and `SmokerContainer` use the
+same three machine slots from `AbstractFurnaceContainer`, followed by the
+player's main inventory and hotbar. Coordinates are relative to the GUI's top
+left corner.
+
+| Index | Role                       | Position or range             |
+| ----- | -------------------------- | ----------------------------- |
+| 0     | Input                      | (56, 17)                      |
+| 1     | Fuel                       | (56, 53)                      |
+| 2     | Result                     | (116, 35)                     |
+| 3-29  | Player main inventory (27) | 9x3 grid, starting at (8, 84) |
+| 30-38 | Player hotbar (9)          | 9 slots, starting at (8, 142) |
+
+Slot 0 is a plain `Slot`: insertion does not check whether an item has a
+recipe, so an item without a matching recipe can remain there without
+smelting. Processing requires a recipe for that menu's type (`SMELTING`,
+`BLASTING`, or `SMOKING`) and enough room in slot 2 for the result. Slot 1
+accepts items with positive burn time or a bucket; a bucket is limited to one.
+Slot 2 rejects insertion and is only for the recipe result.
+
 ## Slot restrictions
 
 `Slot.isItemValid` controls insertion, `canTakeStack` removal, and
@@ -139,8 +161,10 @@ The creative grid starts at (9, 18) and its hotbar at y 112.
 ## Sources
 
 [Minecraft 1.14.4 client source](../../../../../references/minecraft-client-source-1.14.4.md):
-`ContainerType`, `Container`, `Slot`, each container and slot class named above,
-`ScreenManager`, `ContainerScreen`, `DisplayEffectsScreen`, `RecipeBookGui`,
-`CreativeScreen`, `ChestScreen`, `HopperScreen`, `ShulkerBoxScreen`,
-`BeaconScreen`, and `MerchantScreen`. Totals are counted from the `addSlot`
-calls.
+`ContainerType`, `Container`, `Slot`, `AbstractFurnaceContainer`,
+`FurnaceContainer`, `BlastFurnaceContainer`, `SmokerContainer`,
+`FurnaceFuelSlot`, `FurnaceResultSlot`, `AbstractFurnaceTileEntity`, each other
+container and slot class named above, `ScreenManager`, `ContainerScreen`,
+`DisplayEffectsScreen`, `RecipeBookGui`, `CreativeScreen`, `ChestScreen`,
+`HopperScreen`, `ShulkerBoxScreen`, `BeaconScreen`, and `MerchantScreen`. Totals
+are counted from the `addSlot` calls.

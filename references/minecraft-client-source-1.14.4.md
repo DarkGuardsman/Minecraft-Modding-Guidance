@@ -19,14 +19,20 @@ Button and title text was looked up by translation key in `en_us.json`.
 Screenshots on the UI pages were captured from a Forge development client through
 a test harness.
 
+The furnace-style menu slot mapping and behavior were checked in
+`AbstractFurnaceContainer`, `FurnaceFuelSlot`, `FurnaceResultSlot`, and
+`AbstractFurnaceTileEntity` in the mapped sources JAR.
+
 ## When it was referenced
 
 - 2026-12-30
+- 2026-12-31
 
 ## What it was used for
 
 - [Game user interface](../minecraft/game/ui/README.md)
 - [UI code on Forge 1.14](../minecraft/code/forge/1.14/ui/README.md)
+- [Container classes on Forge 1.14](../minecraft/code/forge/1.14/ui/container-classes.md)
 
 ## Corrections
 
