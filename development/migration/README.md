@@ -8,3 +8,5 @@ the exact build and mappings used by the project.
   Forge migration checklist.
 - [Minecraft 1.14 to 1.15](1.14_to_1.15/README.md):
   Forge migration checklist.
+- [Minecraft 1.15 to 1.16](1.15_to_1.16/README.md):
+  Forge migration checklist.

@@ -15,8 +15,10 @@ Add one row per document when you create it.
 | [forge-documentation-1.12.md](forge-documentation-1.12.md)                         | Official Forge documentation, version 1.12.x: OreDictionary                                                  |
 | [forge-documentation-1.14.md](forge-documentation-1.14.md)                         | Official Forge documentation, version 1.14.x: structure, sides, registries, events, capabilities, networking |
 | [forge-documentation-1.15.md](forge-documentation-1.15.md)                         | Official Forge documentation, version 1.15.x: porting, models, project structure, data generation            |
+| [forge-documentation-1.16.md](forge-documentation-1.16.md)                         | Official Forge documentation, version 1.16.x: porting, metadata, mappings, registries, data generation       |
 | [forge-porting-primer-1.12-to-1.14.md](forge-porting-primer-1.12-to-1.14.md)       | Forge 1.12 to 1.13/1.14 migration primer by williewillus                                                     |
 | [forge-porting-primer-1.14-to-1.15.md](forge-porting-primer-1.14-to-1.15.md)       | Forge 1.14 to 1.15 migration primer by williewillus                                                          |
+| [forge-porting-primer-1.15-to-1.16.md](forge-porting-primer-1.15-to-1.16.md)       | Forge 1.15 to 1.16 migration primer by 50ap5ud5                                                              |
 | [git-hooks-manual.md](git-hooks-manual.md)                                         | Git manual page "Hooks used by Git" (`githooks`)                                                             |
 | [google-developer-style-guide.md](google-developer-style-guide.md)                 | Google developer documentation style guide: headings                                                         |
 | [intellij-idea-2026.3.md](intellij-idea-2026.3.md)                                 | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP                                     |
