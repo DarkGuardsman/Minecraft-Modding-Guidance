@@ -9,44 +9,47 @@ link to the reference document, not to the source directly. For the rules, see
 
 Add one row per document when you create it.
 
-| Reference document                                                                 | Source                                                                                                       |
-| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| [agents-md-format.md](agents-md-format.md)                                         | AGENTS.md open format: agent instructions that complement README files                                       |
-| [forge-documentation-1.12.md](forge-documentation-1.12.md)                         | Official Forge documentation, version 1.12.x: OreDictionary                                                  |
-| [forge-documentation-1.14.md](forge-documentation-1.14.md)                         | Official Forge documentation, version 1.14.x: structure, sides, registries, events, capabilities, networking |
-| [forge-documentation-1.15.md](forge-documentation-1.15.md)                         | Official Forge documentation, version 1.15.x: porting, models, project structure, data generation            |
-| [forge-documentation-1.16.md](forge-documentation-1.16.md)                         | Official Forge documentation, version 1.16.x: porting, metadata, mappings, registries, data generation       |
-| [forge-documentation-1.17.md](forge-documentation-1.17.md)                         | Official Forge documentation, version 1.17.x: porting, block entities, capabilities, and metadata            |
-| [forge-porting-primer-1.12-to-1.14.md](forge-porting-primer-1.12-to-1.14.md)       | Forge 1.12 to 1.13/1.14 migration primer by williewillus                                                     |
-| [forge-porting-primer-1.14-to-1.15.md](forge-porting-primer-1.14-to-1.15.md)       | Forge 1.14 to 1.15 migration primer by williewillus                                                          |
-| [forge-porting-primer-1.15-to-1.16.md](forge-porting-primer-1.15-to-1.16.md)       | Forge 1.15 to 1.16 migration primer by 50ap5ud5                                                              |
-| [forge-porting-primer-1.16-to-1.17.md](forge-porting-primer-1.16-to-1.17.md)       | Forge 1.16 to 1.17 migration primer by 50ap5ud5                                                              |
-| [git-hooks-manual.md](git-hooks-manual.md)                                         | Git manual page "Hooks used by Git" (`githooks`)                                                             |
-| [google-developer-style-guide.md](google-developer-style-guide.md)                 | Google developer documentation style guide: headings                                                         |
-| [intellij-idea-2026.3.md](intellij-idea-2026.3.md)                                 | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP                                     |
-| [java-se-api-documentation.md](java-se-api-documentation.md)                       | Java SE API documentation: `Objects`, `Optional`, `List`                                                     |
-| [java-tutorials.md](java-tutorials.md)                                             | The Java Tutorials: exceptions, try-with-resources, immutable objects, raw types                             |
-| [markdownlint-cli2.md](markdownlint-cli2.md)                                       | `markdownlint-cli2`: command-line Markdown linting                                                           |
-| [mcp-specification.md](mcp-specification.md)                                       | Model Context Protocol specification, revision 2026-07-28: stdio, discovery, tools, resources                |
-| [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md)         | Microsoft Style Guide: step-by-step procedures                                                               |
-| [minecraft-wiki.md](minecraft-wiki.md)                                             | Minecraft Wiki page "Chunk": definition of a chunk                                                           |
-| [minecraftforge-source-1.14.md](minecraftforge-source-1.14.md)                     | MinecraftForge source repository, branch 1.14.x: mod loading context classes                                 |
-| [minecraftforge-source-1.15.md](minecraftforge-source-1.15.md)                     | MinecraftForge source repository, branch 1.15.x: render events, model loading, render layers                 |
-| [minecraftforge-source-1.16.md](minecraftforge-source-1.16.md)                     | MinecraftForge source repository, branch 1.16.x: lifecycle, biome and reload events, dimensions              |
-| [minecraftforge-source-1.17.md](minecraftforge-source-1.17.md)                     | MinecraftForge source artifacts for Forge 1.17.1: capabilities, tools, blocks, and HUD overlays              |
-| [ollama-documentation.md](ollama-documentation.md)                                 | Ollama Local FAQ and model library pages for `nomic-embed-text` and `bge-m3`                                 |
-| [owasp-developer-guide.md](owasp-developer-guide.md)                               | OWASP Developer Guide: leveraging security frameworks and libraries                                          |
-| [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md)                       | OWASP Logging Cheat Sheet: data to exclude from logs                                                         |
-| [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                                                         |
-| [pep-0008.md](pep-0008.md)                                                         | PEP 8: Style Guide for Python Code                                                                           |
-| [pep-0257.md](pep-0257.md)                                                         | PEP 257: Docstring Conventions                                                                               |
-| [prettier.md](prettier.md)                                                         | Prettier: code formatting and Markdown prose wrapping                                                        |
-| [python-documentation.md](python-documentation.md)                                 | Python 3.15.3 documentation: `typing`, `venv`, `unittest`, CLI, files, processes, logging, and errors        |
-| [python-packaging-user-guide.md](python-packaging-user-guide.md)                   | Python Packaging User Guide: writing `pyproject.toml`                                                        |
-| [pytest-documentation.md](pytest-documentation.md)                                 | pytest documentation: good integration practices                                                             |
-| [refactoring-guru-code-smells.md](refactoring-guru-code-smells.md)                 | Refactoring Guru: code smell catalog and Duplicate Code                                                      |
-| [sponge-documentation.md](sponge-documentation.md)                                 | SpongePowered documentation page "MCP": definition of Mod Coder Pack                                         |
-| [testkit-forge-docs.md](testkit-forge-docs.md)                                     | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)                                           |
+| Reference document                                                                 | Source                                                                                                         |
+| ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| [agents-md-format.md](agents-md-format.md)                                         | AGENTS.md open format: agent instructions that complement README files                                         |
+| [forge-documentation-1.12.md](forge-documentation-1.12.md)                         | Official Forge documentation, version 1.12.x: OreDictionary                                                    |
+| [forge-documentation-1.14.md](forge-documentation-1.14.md)                         | Official Forge documentation, version 1.14.x: structure, sides, registries, events, capabilities, networking   |
+| [forge-documentation-1.15.md](forge-documentation-1.15.md)                         | Official Forge documentation, version 1.15.x: porting, models, project structure, data generation              |
+| [forge-documentation-1.16.md](forge-documentation-1.16.md)                         | Official Forge documentation, version 1.16.x: porting, metadata, mappings, registries, data generation         |
+| [forge-documentation-1.17.md](forge-documentation-1.17.md)                         | Official Forge documentation, version 1.17.x: porting, block entities, capabilities, and metadata              |
+| [forge-documentation-1.18.md](forge-documentation-1.18.md)                         | Official Forge documentation, version 1.18.x: setup, events, block entities, capabilities, and data generation |
+| [forge-porting-primer-1.12-to-1.14.md](forge-porting-primer-1.12-to-1.14.md)       | Forge 1.12 to 1.13/1.14 migration primer by williewillus                                                       |
+| [forge-porting-primer-1.14-to-1.15.md](forge-porting-primer-1.14-to-1.15.md)       | Forge 1.14 to 1.15 migration primer by williewillus                                                            |
+| [forge-porting-primer-1.15-to-1.16.md](forge-porting-primer-1.15-to-1.16.md)       | Forge 1.15 to 1.16 migration primer by 50ap5ud5                                                                |
+| [forge-porting-primer-1.16-to-1.17.md](forge-porting-primer-1.16-to-1.17.md)       | Forge 1.16 to 1.17 migration primer by 50ap5ud5                                                                |
+| [git-hooks-manual.md](git-hooks-manual.md)                                         | Git manual page "Hooks used by Git" (`githooks`)                                                               |
+| [google-developer-style-guide.md](google-developer-style-guide.md)                 | Google developer documentation style guide: headings                                                           |
+| [intellij-idea-2026.3.md](intellij-idea-2026.3.md)                                 | IntelliJ IDEA 2026.3 Help: inspections, Problems, commit checks, and MCP                                       |
+| [java-se-api-documentation.md](java-se-api-documentation.md)                       | Java SE API documentation: `Objects`, `Optional`, `List`                                                       |
+| [java-tutorials.md](java-tutorials.md)                                             | The Java Tutorials: exceptions, try-with-resources, immutable objects, raw types                               |
+| [markdownlint-cli2.md](markdownlint-cli2.md)                                       | `markdownlint-cli2`: command-line Markdown linting                                                             |
+| [mcp-specification.md](mcp-specification.md)                                       | Model Context Protocol specification, revision 2026-07-28: stdio, discovery, tools, resources                  |
+| [minecraft-java-1.18-release-notes.md](minecraft-java-1.18-release-notes.md)       | Official Minecraft Java Edition 1.18 release notes: world-generation and world-upgrade changes                 |
+| [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md)         | Microsoft Style Guide: step-by-step procedures                                                                 |
+| [minecraft-wiki.md](minecraft-wiki.md)                                             | Minecraft Wiki page "Chunk": definition of a chunk                                                             |
+| [minecraftforge-source-1.14.md](minecraftforge-source-1.14.md)                     | MinecraftForge source repository, branch 1.14.x: mod loading context classes                                   |
+| [minecraftforge-source-1.15.md](minecraftforge-source-1.15.md)                     | MinecraftForge source repository, branch 1.15.x: render events, model loading, render layers                   |
+| [minecraftforge-source-1.16.md](minecraftforge-source-1.16.md)                     | MinecraftForge source repository, branch 1.16.x: lifecycle, biome and reload events, dimensions                |
+| [minecraftforge-source-1.17.md](minecraftforge-source-1.17.md)                     | MinecraftForge source artifacts for Forge 1.17.1: capabilities, tools, blocks, and HUD overlays                |
+| [minecraftforge-source-1.18.md](minecraftforge-source-1.18.md)                     | MinecraftForge source artifacts for Forge 1.18.2: menu, block-entity, tooltip, and rendering APIs              |
+| [ollama-documentation.md](ollama-documentation.md)                                 | Ollama Local FAQ and model library pages for `nomic-embed-text` and `bge-m3`                                   |
+| [owasp-developer-guide.md](owasp-developer-guide.md)                               | OWASP Developer Guide: leveraging security frameworks and libraries                                            |
+| [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md)                       | OWASP Logging Cheat Sheet: data to exclude from logs                                                           |
+| [owasp-secrets-management-cheat-sheet.md](owasp-secrets-management-cheat-sheet.md) | OWASP Secrets Management Cheat Sheet                                                                           |
+| [pep-0008.md](pep-0008.md)                                                         | PEP 8: Style Guide for Python Code                                                                             |
+| [pep-0257.md](pep-0257.md)                                                         | PEP 257: Docstring Conventions                                                                                 |
+| [prettier.md](prettier.md)                                                         | Prettier: code formatting and Markdown prose wrapping                                                          |
+| [python-documentation.md](python-documentation.md)                                 | Python 3.15.3 documentation: `typing`, `venv`, `unittest`, CLI, files, processes, logging, and errors          |
+| [python-packaging-user-guide.md](python-packaging-user-guide.md)                   | Python Packaging User Guide: writing `pyproject.toml`                                                          |
+| [pytest-documentation.md](pytest-documentation.md)                                 | pytest documentation: good integration practices                                                               |
+| [refactoring-guru-code-smells.md](refactoring-guru-code-smells.md)                 | Refactoring Guru: code smell catalog and Duplicate Code                                                        |
+| [sponge-documentation.md](sponge-documentation.md)                                 | SpongePowered documentation page "MCP": definition of Mod Coder Pack                                           |
+| [testkit-forge-docs.md](testkit-forge-docs.md)                                     | The `docs` folder of the BuiltBroken mod testkit (`testkit-forge`)                                             |
 
 ## Reference document format
 

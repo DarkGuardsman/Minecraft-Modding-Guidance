@@ -25,11 +25,13 @@
 ## What it was used for
 
 - [Minecraft 1.16 to 1.17 migration route](../development/migration/1.16_to_1.17/README.md)
+- [Minecraft 1.17 to 1.18 migration route](../development/migration/1.17_to_1.18/README.md)
 - [Forge migration checklist](../development/migration/1.16_to_1.17/forge/README.md)
 - [Preparation and build](../development/migration/1.16_to_1.17/forge/preparation.md)
 - [API changes with source evidence](../development/migration/1.16_to_1.17/forge/api-changes.md)
 - [Code and runtime changes](../development/migration/1.16_to_1.17/forge/code-and-runtime.md)
 - [Mojang mappings (Minecraft code)](../terms/minecraft-code/mojang-mappings.md)
+- [API changes with source evidence](../development/migration/1.17_to_1.18/forge/api-changes.md)
 
 ## Corrections
 

@@ -19,6 +19,12 @@ selected files. The comparison read
 `TierSortingRegistry.java`; and `net/minecraftforge/client/gui/OverlayRegistry.java`.
 The source was not read in full.
 
+For the 1.17.1-to-1.18.2 comparison, also downloaded and inspected
+`net/minecraftforge/common/extensions/IForgeContainerType.java`,
+`IForgeBlockEntity.java`, `net/minecraftforge/client/event/RenderWorldLastEvent.java`,
+and `RenderTooltipEvent.java` in the same pinned `1.17.1-37.1.1` source
+artifact on 2026-12-31.
+
 ## When it was referenced
 
 - 2026-12-31
@@ -26,6 +32,7 @@ The source was not read in full.
 ## What it was used for
 
 - [Forge API changes from 1.16.5 to 1.17.1](../development/migration/1.16_to_1.17/forge/api-changes.md)
+- [Forge API changes from 1.17.1 to 1.18.2](../development/migration/1.17_to_1.18/forge/api-changes.md)
 - [Capability token (Minecraft code)](../terms/minecraft-code/capability-token.md)
 - [Tool action (Minecraft code)](../terms/minecraft-code/tool-action.md)
 
