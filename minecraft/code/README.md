@@ -5,12 +5,13 @@ grouped by mod loader and Minecraft version:
 `minecraft/code/{loader}/{version}`. Player-facing information about the game
 lives under [game](../game/README.md).
 
-| Page or folder                         | Covers                                                                                                                                                       |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [project-setup.md](project-setup.md)   | Setup practices for any loader, such as one registration class per content category, treating `/api` code as public, persisted data, and version differences |
-| [mcp-ui-testing.md](mcp-ui-testing.md) | Letting an agent drive a development client through Minecraft Mod MCP: safety, verifying each action, and UI playbooks                                       |
-| [forge](forge/README.md)               | Forge primary sources (official docs and source code), `build.gradle` setup, and version index                                                               |
-| [forge/1.14](forge/1.14/README.md)     | Forge for Minecraft 1.14: content, data packs, rendering, networking, persistence, and testing                                                              |
+- [Project setup](project-setup.md): shared practices for setting up a mod.
+- [Minecraft MCP UI testing](mcp-ui-testing.md): safe development-client
+  testing and UI playbooks.
+- [Forge](forge/README.md): primary sources, build setup, and version index.
+- [Forge 1.14](forge/1.14/README.md): content, data packs, rendering,
+  networking, persistence, and tests.
+- [NeoForge](neoforge/README.md): primary sources, setup, and version index.
 
 The folder layout used for the Forge clones and mod projects on disk is in
 [workspace-layout.md](workspace-layout.md).

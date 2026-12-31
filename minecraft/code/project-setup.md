@@ -4,6 +4,16 @@ Setup practices that apply to a mod on any loader or Minecraft version.
 Loader-specific setup lives under `minecraft/code/{loader}`, for example
 [Forge build setup](forge/build-gradle.md).
 
+## Loader choice for Minecraft 1.20.2 and newer
+
+For new projects in this repository targeting Minecraft 1.20.2 or newer, use
+NeoForge by default unless the project has a requirement for another loader.
+NeoForged recommends Forge for Minecraft 1.20.1 and NeoForge for 1.20.2 and
+newer; see its [user guide](../../references/neoforge-documentation-1.20.4.md).
+Start from the [NeoForge guidance](neoforge/README.md), and use the
+[Forge 1.20.1 to NeoForge 1.20.2 migration route](../../development/migration/1.20.1_to_1.20.2/README.md)
+when porting an existing project.
+
 ## One registration class per content category
 
 Give each category of content its own class that owns its registration, for

@@ -37,6 +37,7 @@ Add one row per document when you create it.
 | [minecraft-java-1.18-release-notes.md](minecraft-java-1.18-release-notes.md)         | Official Minecraft Java Edition 1.18 release notes: world-generation and world-upgrade changes                 |
 | [minecraft-java-1.19-release-notes.md](minecraft-java-1.19-release-notes.md)         | Official Minecraft Java Edition 1.19 release notes: data-pack and chat changes                                 |
 | [minecraft-java-1.20-release-notes.md](minecraft-java-1.20-release-notes.md)         | Official Minecraft Java Edition 1.20 release notes: data-pack and resource-pack changes                        |
+| [minecraft-java-1.20.2-release-notes.md](minecraft-java-1.20.2-release-notes.md)     | Official Minecraft Java Edition 1.20.2 release notes: gameplay, networking, data and resource packs            |
 | [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md)           | Microsoft Style Guide: step-by-step procedures                                                                 |
 | [minecraft-wiki.md](minecraft-wiki.md)                                               | Minecraft Wiki page "Chunk": definition of a chunk                                                             |
 | [minecraftforge-source-1.14.md](minecraftforge-source-1.14.md)                       | MinecraftForge source repository, branch 1.14.x: mod loading context classes                                   |
@@ -46,6 +47,11 @@ Add one row per document when you create it.
 | [minecraftforge-source-1.18.md](minecraftforge-source-1.18.md)                       | MinecraftForge source artifacts for Forge 1.18.2: menu, block-entity, tooltip, and rendering APIs              |
 | [minecraftforge-source-1.19.md](minecraftforge-source-1.19.md)                       | MinecraftForge source artifact for Forge 1.19.2: biome modifiers and registry events                           |
 | [minecraftforge-source-1.20.md](minecraftforge-source-1.20.md)                       | MinecraftForge source artifact for Forge 1.20.1: capabilities, networking, events, and client helpers          |
+| [neoforge-20.2-release.md](neoforge-20.2-release.md)                                 | NeoForge 20.2 announcement: package, loader ID, mappings, and NeoGradle                                        |
+| [neoforge-documentation-1.20.4.md](neoforge-documentation-1.20.4.md)                 | Official NeoForge documentation: 1.20.4 setup and metadata, plus the user guide's loader recommendation        |
+| [neoforge-eventbus-20.2.md](neoforge-eventbus-20.2.md)                               | NeoForge 20.2 EventBus migration guidance                                                                      |
+| [neoforge-mdk-1.20.2.md](neoforge-mdk-1.20.2.md)                                     | NeoForge Minecraft 1.20.2 MDK at a pinned commit: Gradle, Java, and metadata                                   |
+| [neoforge-registry-rework-20.2.md](neoforge-registry-rework-20.2.md)                 | NeoForge 20.2.59-beta registry API migration guidance                                                          |
 | [ollama-documentation.md](ollama-documentation.md)                                   | Ollama Local FAQ and model library pages for `nomic-embed-text` and `bge-m3`                                   |
 | [owasp-developer-guide.md](owasp-developer-guide.md)                                 | OWASP Developer Guide: leveraging security frameworks and libraries                                            |
 | [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md)                         | OWASP Logging Cheat Sheet: data to exclude from logs                                                           |

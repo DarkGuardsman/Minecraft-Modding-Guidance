@@ -18,3 +18,5 @@ the exact build and mappings used by the project.
   Forge migration checklist.
 - [Minecraft 1.19 to 1.20](1.19_to_1.20/README.md):
   Forge migration checklist.
+- [Minecraft 1.20.1 Forge to 1.20.2 NeoForge](1.20.1_to_1.20.2/README.md):
+  migration checklist for the Minecraft and loader change.
