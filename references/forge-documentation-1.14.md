@@ -39,6 +39,10 @@
 Read online. The pages listed below were read. Some page text was cut off in
 the fetch output, so only the visible text was relied on.
 
+- 2026-12-31: Read the Legacy page `legacy/porting1214/` online. It says the
+  1.12-to-1.14 porting documentation is still in progress and links to
+  williewillus's primer.
+
 - `gettingstarted/` (Getting Started)
 - `gettingstarted/structuring/` (Structuring Your Mod)
 - `concepts/sides/` (Sides)
@@ -77,6 +81,7 @@ from 1.12 to 1.13/1.14. Requests for `datagen/intro/`, `utilities/tags/`,
 
 - 2026-12-28
 - 2026-12-29
+- 2026-12-31
 
 ## What it was used for
 
@@ -106,6 +111,7 @@ from 1.12 to 1.13/1.14. Requests for `datagen/intro/`, `utilities/tags/`,
 - [Debug profiler on Forge 1.14](../minecraft/code/forge/1.14/debug-profiler.md)
 - [Versioning for Forge 1.14 mods](../minecraft/code/forge/1.14/versioning.md)
 - [Forge 1.14 coverage gaps](../minecraft/code/forge/1.14/coverage-gaps.md)
+- [Forge 1.12.2 to 1.14.x migration guidance](../development/migration/1.12.2_to_1.14/forge/README.md)
 
 ## Corrections
 
