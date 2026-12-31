@@ -16,3 +16,5 @@ the exact build and mappings used by the project.
   Forge migration checklist.
 - [Minecraft 1.18 to 1.19](1.18_to_1.19/README.md):
   Forge migration checklist.
+- [Minecraft 1.19 to 1.20](1.19_to_1.20/README.md):
+  Forge migration checklist.
