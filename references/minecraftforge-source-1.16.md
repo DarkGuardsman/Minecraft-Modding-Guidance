@@ -11,7 +11,12 @@
 
 ## How it was referenced
 
-Cloned and inspected selected files at the pinned commit. The comparison read
+Cloned and inspected selected files at the pinned commit. For the
+1.16.5-to-1.17.1 API comparison, also downloaded and inspected selected files
+from the Forge `1.16.5-36.2.39` source artifact at
+<https://maven.minecraftforge.net/net/minecraftforge/forge/1.16.5-36.2.39/forge-1.16.5-36.2.39-sources.jar>.
+The comparison read its `CapabilityManager.java`, `ToolType.java`, and
+`IForgeBlock.java`. The branch comparison read
 `src/main/java/net/minecraftforge/fml/event/lifecycle/FMLCommonSetupEvent.java`,
 `src/main/java/net/minecraftforge/fml/event/lifecycle/ParallelDispatchEvent.java`,
 `src/main/java/net/minecraftforge/fml/DeferredWorkQueue.java`,
