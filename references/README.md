@@ -18,6 +18,7 @@ Add one row per document when you create it.
 | [forge-documentation-1.16.md](forge-documentation-1.16.md)                         | Official Forge documentation, version 1.16.x: porting, metadata, mappings, registries, data generation         |
 | [forge-documentation-1.17.md](forge-documentation-1.17.md)                         | Official Forge documentation, version 1.17.x: porting, block entities, capabilities, and metadata              |
 | [forge-documentation-1.18.md](forge-documentation-1.18.md)                         | Official Forge documentation, version 1.18.x: setup, events, block entities, capabilities, and data generation |
+| [forge-documentation-1.19.md](forge-documentation-1.19.md)                         | Official Forge documentation, version 1.19.x: setup, registries, events, and porting index                     |
 | [forge-porting-primer-1.12-to-1.14.md](forge-porting-primer-1.12-to-1.14.md)       | Forge 1.12 to 1.13/1.14 migration primer by williewillus                                                       |
 | [forge-porting-primer-1.14-to-1.15.md](forge-porting-primer-1.14-to-1.15.md)       | Forge 1.14 to 1.15 migration primer by williewillus                                                            |
 | [forge-porting-primer-1.15-to-1.16.md](forge-porting-primer-1.15-to-1.16.md)       | Forge 1.15 to 1.16 migration primer by 50ap5ud5                                                                |
@@ -30,6 +31,7 @@ Add one row per document when you create it.
 | [markdownlint-cli2.md](markdownlint-cli2.md)                                       | `markdownlint-cli2`: command-line Markdown linting                                                             |
 | [mcp-specification.md](mcp-specification.md)                                       | Model Context Protocol specification, revision 2026-07-28: stdio, discovery, tools, resources                  |
 | [minecraft-java-1.18-release-notes.md](minecraft-java-1.18-release-notes.md)       | Official Minecraft Java Edition 1.18 release notes: world-generation and world-upgrade changes                 |
+| [minecraft-java-1.19-release-notes.md](minecraft-java-1.19-release-notes.md)       | Official Minecraft Java Edition 1.19 release notes: data-pack and chat changes                                 |
 | [microsoft-style-guide-procedures.md](microsoft-style-guide-procedures.md)         | Microsoft Style Guide: step-by-step procedures                                                                 |
 | [minecraft-wiki.md](minecraft-wiki.md)                                             | Minecraft Wiki page "Chunk": definition of a chunk                                                             |
 | [minecraftforge-source-1.14.md](minecraftforge-source-1.14.md)                     | MinecraftForge source repository, branch 1.14.x: mod loading context classes                                   |
@@ -37,6 +39,7 @@ Add one row per document when you create it.
 | [minecraftforge-source-1.16.md](minecraftforge-source-1.16.md)                     | MinecraftForge source repository, branch 1.16.x: lifecycle, biome and reload events, dimensions                |
 | [minecraftforge-source-1.17.md](minecraftforge-source-1.17.md)                     | MinecraftForge source artifacts for Forge 1.17.1: capabilities, tools, blocks, and HUD overlays                |
 | [minecraftforge-source-1.18.md](minecraftforge-source-1.18.md)                     | MinecraftForge source artifacts for Forge 1.18.2: menu, block-entity, tooltip, and rendering APIs              |
+| [minecraftforge-source-1.19.md](minecraftforge-source-1.19.md)                     | MinecraftForge source artifact for Forge 1.19.2: biome modifiers and registry events                           |
 | [ollama-documentation.md](ollama-documentation.md)                                 | Ollama Local FAQ and model library pages for `nomic-embed-text` and `bge-m3`                                   |
 | [owasp-developer-guide.md](owasp-developer-guide.md)                               | OWASP Developer Guide: leveraging security frameworks and libraries                                            |
 | [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md)                       | OWASP Logging Cheat Sheet: data to exclude from logs                                                           |

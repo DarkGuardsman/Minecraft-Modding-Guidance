@@ -16,6 +16,11 @@
   `IForgeBlockEntity.java`; `net/minecraftforge/client/event/RenderTooltipEvent.java`,
   `RenderLevelLastEvent.java`, and `RenderLevelStageEvent.java`. The source was
   not read in full.
+- Re-read selected files for the 1.18.2-to-1.19.2 comparison on 2026-12-31:
+  `net/minecraftforge/event/world/BiomeLoadingEvent.java`,
+  `net/minecraftforge/event/RegistryEvent.java`,
+  `net/minecraftforge/client/event/ClientChatEvent.java`,
+  `ClientChatReceivedEvent.java`, and `net/minecraftforge/event/ServerChatEvent.java`.
 - Vanilla block-entity save method guidance was checked in the versioned Forge
   documentation; this Forge source artifact does not provide the vanilla
   `BlockEntity` source file.
@@ -23,11 +28,14 @@
 ## When it was referenced
 
 - 2026-12-31
+- 2026-12-31 (1.18.2-to-1.19.2 comparison)
 
 ## What it was used for
 
 - [Forge API changes from 1.17.1 to 1.18.2](../development/migration/1.17_to_1.18/forge/api-changes.md)
+- [Forge API changes from 1.18.2 to 1.19.2](../development/migration/1.18_to_1.19/forge/api-changes.md)
 - [Code and runtime changes](../development/migration/1.17_to_1.18/forge/code-and-runtime.md)
+- [Code and runtime changes](../development/migration/1.18_to_1.19/forge/code-and-runtime.md)
 
 ## Corrections
 
