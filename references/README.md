@@ -49,13 +49,17 @@ Add one row per document when you create it.
 | [minecraftforge-source-1.20.md](minecraftforge-source-1.20.md)                       | MinecraftForge source artifact for Forge 1.20.1: capabilities, networking, events, and client helpers          |
 | [neoforge-20.2-release.md](neoforge-20.2-release.md)                                 | NeoForge 20.2 announcement: package, loader ID, mappings, and NeoGradle                                        |
 | [neoforge-21.0-release.md](neoforge-21.0-release.md)                                 | NeoForge 21.0 announcement: 1.21 vanilla and NeoForge API changes                                              |
+| [neoforge-21.11-release.md](neoforge-21.11-release.md)                               | NeoForge 21.11 announcement for Minecraft 1.21.11                                                              |
+| [neoforge-changelog.md](neoforge-changelog.md)                                       | Official NeoForge changelog: published builds and Minecraft target lines                                       |
 | [neoforge-documentation-1.20.4.md](neoforge-documentation-1.20.4.md)                 | Official NeoForge documentation: 1.20.4 setup and metadata, plus the user guide's loader recommendation        |
 | [neoforge-documentation-1.21.1.md](neoforge-documentation-1.21.1.md)                 | Official NeoForge documentation for the 1.21–1.21.1 line: setup, metadata, and testing                         |
 | [neoforge-eventbus-20.2.md](neoforge-eventbus-20.2.md)                               | NeoForge 20.2 EventBus migration guidance                                                                      |
 | [neoforge-mdk-1.20.2.md](neoforge-mdk-1.20.2.md)                                     | NeoForge Minecraft 1.20.2 MDK at a pinned commit: Gradle, Java, and metadata                                   |
 | [neoforge-mdk-1.21.1.md](neoforge-mdk-1.21.1.md)                                     | NeoForge Minecraft 1.21.1 NeoGradle MDK at a pinned commit: Gradle, Java, and metadata                         |
+| [neoforge-migration-primer-26.4.md](neoforge-migration-primer-26.4.md)               | NeoForged vanilla migration primer from Minecraft 26.3 to 26.4                                                 |
 | [neoforge-migration-primers-1.21.md](neoforge-migration-primers-1.21.md)             | NeoForged vanilla migration primers from 1.20.6 to 1.21 and from 1.21 to 1.21.1                                |
 | [neoforge-registry-rework-20.2.md](neoforge-registry-rework-20.2.md)                 | NeoForge 20.2.59-beta registry API migration guidance                                                          |
+| [neoforge-versioning.md](neoforge-versioning.md)                                     | Official NeoForge versioning documentation: Minecraft and NeoForge version formats                             |
 | [ollama-documentation.md](ollama-documentation.md)                                   | Ollama Local FAQ and model library pages for `nomic-embed-text` and `bge-m3`                                   |
 | [owasp-developer-guide.md](owasp-developer-guide.md)                                 | OWASP Developer Guide: leveraging security frameworks and libraries                                            |
 | [owasp-logging-cheat-sheet.md](owasp-logging-cheat-sheet.md)                         | OWASP Logging Cheat Sheet: data to exclude from logs                                                           |
