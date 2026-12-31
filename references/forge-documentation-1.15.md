@@ -14,9 +14,10 @@
 ## How it was referenced
 
 - Read online on 2026-12-31: `legacy/porting/`, `gettingstarted/structuring/`,
-  `models/introduction/`, and `datagen/intro/`. The `legacy/porting/` page links
-  the 1.14-to-1.15 primer. Some pages returned HTTP 429 when requested, so their
-  content was not relied on.
+  `models/introduction/`, `datagen/intro/`, `events/intro/`, and
+  `concepts/lifecycle/`. The `legacy/porting/` page links the 1.14-to-1.15
+  primer. The events and lifecycle pages were fetched successfully; some other
+  pages returned HTTP 429, and their content was not relied on.
 - Used the documentation for destination-side context, not as proof that an
   API's behavior is identical across all Forge 1.15 builds.
 
@@ -30,6 +31,7 @@
 - [Forge migration checklist](../development/migration/1.14_to_1.15/forge/README.md)
 - [Preparation and build](../development/migration/1.14_to_1.15/forge/preparation.md)
 - [Content, resources, and saved data](../development/migration/1.14_to_1.15/forge/content-and-resources.md)
+- [API changes with source evidence](../development/migration/1.14_to_1.15/forge/api-changes.md)
 
 ## Corrections
 

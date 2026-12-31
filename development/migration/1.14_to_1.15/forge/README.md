@@ -10,6 +10,8 @@ and [porting-primer reference](../../../../references/forge-porting-primer-1.14-
 
 - [Preparation and build](preparation.md): preserve a baseline, select the
   target build, and inventory model and rendering paths.
+- [API changes with source evidence](api-changes.md): compare verified event,
+  model-loader, render-layer, import, and method-signature examples.
 - [Code and runtime](code-and-runtime.md): Forge model loaders, render batching,
   and API checks.
 - [Content, resources, and saved data](content-and-resources.md): resource and

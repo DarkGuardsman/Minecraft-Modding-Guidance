@@ -14,7 +14,8 @@ world-generation or mapping behavior.
   features so the port can be compared with known behavior.
 - Inventory custom biomes, dimensions, world-generation features, structures,
   dimension lightmap changes, renderers, data serializers, and any code that
-  reads or writes world or capability data.
+  reads or writes world or capability data. Record event listeners, Forge
+  helpers, imports, and overridden method signatures as well.
 
 ## Select and set up the target
 
@@ -37,3 +38,7 @@ the 1.16.5 mapping setup. For targets before 1.16.2, verify world-generation
 code against that target instead of assuming the later data-driven system.
 Likewise, do not assume the 1.16.5 mapping defaults apply to an earlier 1.16.x
 MDK.
+
+Use the [source-checked API comparison](api-changes.md) as a starting point for
+Forge changes. It covers selected source commits, not every Forge build in the
+1.15.x or 1.16.x ranges.

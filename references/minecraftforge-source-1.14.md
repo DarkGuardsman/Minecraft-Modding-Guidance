@@ -25,10 +25,14 @@ On 2026-12-29, opened the matching-branch files named below after targeted
 searches. The clone remained at commit
 `2bfa53b05a1482255844807e52875d6c03dc48d0`.
 
+On 2026-12-31, opened `src/main/java/net/minecraftforge/client/event/RenderWorldLastEvent.java`
+to compare its constructor and accessors with the 1.15 source branch.
+
 ## When it was referenced
 
 - 2026-12-28
 - 2026-12-29
+- 2026-12-31
 
 ## What it was used for
 
@@ -49,6 +53,10 @@ FMLModLoadingContext'` finds no definition. The only use of the name
   is nullable and returns `ServerPlayerEntity`; `Context.enqueueWork(Runnable)`
   schedules or immediately runs work on the logical-side work queue. Used by
   [Networking with SimpleImpl on Forge 1.14](../minecraft/code/forge/1.14/networking.md).
+- `src/main/java/net/minecraftforge/client/event/RenderWorldLastEvent.java`:
+  the event constructor takes `WorldRenderer` and `float`; its accessors are
+  `getContext()` and `getPartialTicks()`. Compared with the Forge 1.15 source in
+  the [1.14-to-1.15 API comparison](../development/migration/1.14_to_1.15/forge/api-changes.md).
 - `src/main/java/net/minecraftforge/client/model/generators/ModelProvider.java`
   declares `registerModels()`, and
   `src/main/java/net/minecraftforge/client/model/generators/BlockStateProvider.java`

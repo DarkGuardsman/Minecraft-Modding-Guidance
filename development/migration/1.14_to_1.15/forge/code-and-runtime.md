@@ -5,6 +5,11 @@ centers its 1.15 changes on rendering. Use the target-version documentation and
 source to confirm class and method names; the primer is not a complete API
 reference.
 
+See the [source-checked API examples](api-changes.md) for specific changes to
+`RenderWorldLastEvent`, model loaders, render layers, and block-render
+signatures. The examples compare one 1.14.4 and one 1.15.2 source point; verify
+the exact project target before applying them.
+
 ## Model loading
 
 - Find Forge-specific model logic encoded in blockstate JSON. The primer says

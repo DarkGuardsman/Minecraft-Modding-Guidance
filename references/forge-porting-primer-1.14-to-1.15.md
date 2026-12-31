@@ -24,6 +24,7 @@
 - [Forge migration checklist](../development/migration/1.14_to_1.15/forge/README.md)
 - [Preparation and build](../development/migration/1.14_to_1.15/forge/preparation.md)
 - [Code and runtime changes](../development/migration/1.14_to_1.15/forge/code-and-runtime.md)
+- [API changes with source evidence](../development/migration/1.14_to_1.15/forge/api-changes.md)
 - [Content, resources, and saved data](../development/migration/1.14_to_1.15/forge/content-and-resources.md)
 - [Migration verification](../development/migration/1.14_to_1.15/forge/verification.md)
 - [Batched rendering (Minecraft code)](../terms/minecraft-code/batched-rendering.md)

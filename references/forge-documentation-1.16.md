@@ -14,7 +14,8 @@
 
 - Read online on 2026-12-31: `legacy/porting/`, `gettingstarted/`,
   `gettingstarted/structuring/`, `concepts/registries/`, `models/introduction/`,
-  `datagen/intro/`, and `datastorage/worldsaveddata/`.
+  `datagen/intro/`, `datastorage/worldsaveddata/`, `events/intro/`, and
+  `concepts/lifecycle/`.
 - Used for destination-side context, not as proof that an API's behavior is
   identical across every Forge 1.16 build.
 
@@ -28,8 +29,17 @@
 - [Forge migration checklist](../development/migration/1.15_to_1.16/forge/README.md)
 - [Preparation and build](../development/migration/1.15_to_1.16/forge/preparation.md)
 - [Content, resources, and saved data](../development/migration/1.15_to_1.16/forge/content-and-resources.md)
+- [API changes with source evidence](../development/migration/1.15_to_1.16/forge/api-changes.md)
 - [Mojang mappings (Minecraft code)](../terms/minecraft-code/mojang-mappings.md)
 
 ## Corrections
 
-None known.
+- 2026-12-31: the `concepts/lifecycle/` example calls
+  `FMLModLoadingContext.get().getModEventBus()`. The pinned Forge 1.16 source
+  branch's MDK example imports and calls
+  `FMLJavaModLoadingContext.get().getModEventBus()` instead. The examples
+  conflict; the source-specific comparison is recorded in the
+  [1.15-to-1.16 API changes page](../development/migration/1.15_to_1.16/forge/api-changes.md).
+  On 2026-12-31, the maintainer chose to leave this discrepancy unresolved:
+  preserve both examples and require checking the exact target MDK rather than
+  treating either name as universal guidance.

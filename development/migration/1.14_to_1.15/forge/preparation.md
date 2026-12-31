@@ -13,7 +13,8 @@ unchanged.
   features so the port can be compared with known behavior.
 - Inventory custom model loading, block and item models, block render layers,
   tile-entity and entity renderers, particles, GUI rendering, and any direct
-  `GlStateManager` or OpenGL calls.
+  `GlStateManager` or OpenGL calls. Also inventory event listeners, overridden
+  methods, and Forge helper APIs used by the mod.
 
 ## Select and set up the target
 
@@ -34,3 +35,6 @@ describe 1.14 behavior and may help locate existing mod patterns. They are not a
 1.15 API guarantee. For changed rendering call sites, compare against the
 target-version source and examples shipped with the selected MDK; do not make
 mechanical name substitutions without verifying behavior.
+
+Use the [source-checked API examples](api-changes.md) as a starting inventory,
+not as a complete list of changes for every 1.14.x or 1.15.x build.

@@ -25,6 +25,7 @@
 - [Forge migration checklist](../development/migration/1.15_to_1.16/forge/README.md)
 - [Preparation and build](../development/migration/1.15_to_1.16/forge/preparation.md)
 - [Code and runtime changes](../development/migration/1.15_to_1.16/forge/code-and-runtime.md)
+- [API changes with source evidence](../development/migration/1.15_to_1.16/forge/api-changes.md)
 - [Content, resources, and saved data](../development/migration/1.15_to_1.16/forge/content-and-resources.md)
 - [Migration verification](../development/migration/1.15_to_1.16/forge/verification.md)
 - [DataFixerUpper (Minecraft code)](../terms/minecraft-code/data-fixer-upper.md)

@@ -7,6 +7,10 @@ route's API-specific checklists to verify the behavior of the actual mod.
 
 - Build from a clean checkout with the exact target Minecraft, Forge, mappings,
   Gradle wrapper, and JVM recorded in the project.
+- Compare changed overrides, event handlers, Forge helpers, and imports with the
+  selected target source. For each, record whether the difference is a mapping
+  rename, signature or package change, removal, or behavior change; then verify
+  the affected feature at runtime.
 - Start the development client and, when supported, a dedicated server. Exercise
   a representative path through registration, recipes and tags, networking,
   capabilities, and other systems used by the mod.

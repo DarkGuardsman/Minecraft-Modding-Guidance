@@ -11,6 +11,8 @@ and [porting-primer reference](../../../../references/forge-porting-primer-1.15-
 
 - [Preparation and build](preparation.md): preserve a baseline, select the
   exact target, and check metadata and mappings.
+- [API changes with source evidence](api-changes.md): compare lifecycle work,
+  biome and reload events, dimension helpers, and the mod-loading context.
 - [Code and runtime](code-and-runtime.md): world generation, dimensions,
   registries, serialization, and rendering.
 - [Content, resources, and saved data](content-and-resources.md): data-driven

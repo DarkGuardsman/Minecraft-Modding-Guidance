@@ -4,6 +4,10 @@ The [porting primer](../../../../references/forge-porting-primer-1.15-to-1.16.md
 is a high-level migration inventory, not a complete API reference. Confirm
 names, signatures, and behavior against the exact Forge target.
 
+The [source-checked API comparison](api-changes.md) records specific Forge
+changes between pinned 1.15.2 and 1.16.5 source branches. It does not replace
+checking the selected target build or mapped Minecraft source.
+
 ## World generation and biomes
 
 - Inventory all biome, structure, feature, and dimension-generation code. The
@@ -52,3 +56,6 @@ Compile and test every subsystem the mod uses, including registration, events,
 networking, capabilities, recipes, and client/server loading. The primer is not
 an exhaustive list of Forge API changes. Keep client-only code out of
 dedicated-server loading paths and verify behavior against the selected target.
+Compare each event type, helper, import, and overridden method with the
+[API-change examples](api-changes.md); do not infer a universal replacement from
+one source pair.
