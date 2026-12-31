@@ -20,3 +20,5 @@ the exact build and mappings used by the project.
   Forge migration checklist.
 - [Minecraft 1.20.1 Forge to 1.20.2 NeoForge](1.20.1_to_1.20.2/README.md):
   migration checklist for the Minecraft and loader change.
+- [Minecraft 1.20.6 to 1.21.1 NeoForge](1.20.6_to_1.21.1/README.md):
+  migration checklist for the Minecraft version change on NeoForge.
